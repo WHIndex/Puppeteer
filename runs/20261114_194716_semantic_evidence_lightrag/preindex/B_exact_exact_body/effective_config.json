@@ -1,0 +1,72 @@
+{
+  "protocol_sha256": "142902a3a423e2fb56f78dea61870885aaaebf421fe8eb2e6f1469e2a4e2c9c4",
+  "condition": "B_exact",
+  "preindex_method": "exact_body",
+  "ordered_input_body_sha256": [
+    "1d697cff8b793158dee790342b1c4768beec176cd26429c60ae23f61a4cb3f78",
+    "08048ddce842e67b3a236c7374a3ac7c27ae322a60b9d1213fb207bce971d8e6",
+    "e8ef0dd547e88fb98992e8e19c36a0703a4d29e0d2e24609c46243016ee75f85",
+    "a6f9836efb7fa933dfc6b82ac08e1ab8131ac9574372a0bae4c49e91a7c0633d",
+    "7e45a779fda3936887a97e76e8c08424374d2be4413acd371ad4c5071bbfe33a",
+    "fd42a93b13f0acbbbecc730d392f24427a43cd3a0d444c10409991f8c2ea0a9c",
+    "88a5c290e95fcca72076467864819e9cc03d1187ebf89a10f5b4ec88eeaba322",
+    "66c28114d87f220ae4b5b675461acbe0930eec4031b78bbacc09c2f004579dbb",
+    "a4409e0a8469ae83b0c2427aab2ffd02bf8ca3dff1ca0938a3940b67a8c721bd",
+    "79ba74f15e578dc76beb7df3f20762f9be43bbb4a64cd37719968ea5e80754c8",
+    "b81f5cf2d91856b0d0ab39791e041e2d6236c49d9a45f5ab8f791a3aaad89fcd",
+    "abb5ee586f3e9b1e2bf3351e360f589f8be34f947f4496d460cb90ec4a43e81c",
+    "540228fe1c99b1acc41eace704443aca0c2d5d7a401a6f7491d119aefa94481b",
+    "4a3704196fbcc7ec33d9e61e131bb118354e09067961f0b9041bdde59c816b5a",
+    "d9b7578c68d563fff3d8306abc827e69e992b4f7bd9ad7dfd96edef06ab18de4",
+    "84ea4c41eddb367b6f9f8fffa05995677d1ea1ad850720a3e9d32d033e395914",
+    "641fdde0e66cdb7c8b26ffa1be1d3ab042ac95462385ccad7bbf59bf6cd7aff3",
+    "39b2d3f1816e3eafe5474c632a804286bbba762664a3da25f6389aecb852daa1",
+    "d36f060b9dec90ced4a650cbd0a3de0854ae80e7d0619a3afbc9890f70a571e8",
+    "179dc13fd003cfd621422c2a6c25c498f0f90da638a068d780a8cdd94aeabdbd",
+    "359f1a3dbbd5b3de280952edd02640ba88f032b73e9d5a910f39738f5c167124"
+  ],
+  "rag_addon_params": {
+    "language": "English",
+    "entity_type_prompt_file": "",
+    "chunker": {
+      "fixed_token": {
+        "split_by_character": null,
+        "split_by_character_only": false,
+        "chunk_overlap_token_size": 100
+      },
+      "recursive_character": {
+        "separators": [
+          "\n\n",
+          "\n",
+          "。",
+          "！",
+          "？",
+          "；",
+          "，",
+          " ",
+          ""
+        ],
+        "chunk_overlap_token_size": 100
+      },
+      "semantic_vector": {
+        "breakpoint_threshold_type": "percentile",
+        "breakpoint_threshold_amount": null,
+        "buffer_size": 1,
+        "sentence_split_regex": "(?<=[.?!])\\s+|(?<=[。？！])"
+      },
+      "paragraph_semantic": {
+        "chunk_token_size": 2000,
+        "chunk_overlap_token_size": 100
+      },
+      "chunk_token_size": 1200
+    }
+  },
+  "kg_chunk_pick_method": "VECTOR",
+  "max_source_ids_per_entity": 200,
+  "max_source_ids_per_relation": 200,
+  "source_ids_limit_method": "KEEP",
+  "model": "gpt-4o-mini",
+  "body_only": true,
+  "custom_ids_passed": false,
+  "custom_file_paths_passed": false
+}

@@ -1,0 +1,5 @@
+# 最终决定
+
+`PROCEED_TO_GLOBAL_INDEX_NOT_READER`。
+
+下一边界是为冻结全局Clean构建OpenIE/Embedding/Graph索引并仅做离线Retriever核验。只有Graph与IndependentDense均提供足够完整两跳证据机会后，才允许预注册C0/C1/C2小规模Reader。本轮不启动Reader。

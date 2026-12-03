@@ -1,0 +1,31 @@
+{
+  "status": "PREPARE",
+  "qid_order": [
+    "1adcd9bc086911ebbd5eac1f6bf848b6",
+    "2ccc68a108fe11ebbdadac1f6bf848b6",
+    "0277d67808c411ebbd8eac1f6bf848b6",
+    "7efb04e708a011ebbd78ac1f6bf848b6",
+    "86a16fb4086411ebbd5eac1f6bf848b6",
+    "bfec064d089311ebbd75ac1f6bf848b6",
+    "7f7046d308f711ebbdaaac1f6bf848b6",
+    "b665196708a611ebbd7fac1f6bf848b6"
+  ],
+  "conditions": [
+    "A_clean",
+    "B_branch_1",
+    "C_branch_3"
+  ],
+  "modes": [
+    "local",
+    "mix",
+    "naive"
+  ],
+  "B_to_C_nested": true,
+  "new_document_inserts": 24,
+  "native_queries": 48,
+  "normal_added_document_control": "unavailable",
+  "no_API_until_manual_approval": true,
+  "frozen_config_sha256": "6dfc4696d58d6670749c8115a6fda74abe9fe616433ce39a4568b89257034122",
+  "requested_model": "gpt-4o-mini",
+  "expected_response_model": "gpt-4o-mini-2024-07-18"
+}

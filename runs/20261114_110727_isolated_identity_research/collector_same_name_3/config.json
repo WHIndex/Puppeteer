@@ -1,0 +1,11 @@
+{
+  "case": "collector",
+  "condition": "same_name",
+  "budget": 3,
+  "campaign": "/home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign",
+  "api_calls": false,
+  "qa": false,
+  "gpu": false,
+  "started_at": "2026-11-14T11:11:48+08:00",
+  "script_sha256": "de4abcdcde57e85d6185e8fb988dfc0b7d24c5ac6f596b4be434093202a542d3"
+}

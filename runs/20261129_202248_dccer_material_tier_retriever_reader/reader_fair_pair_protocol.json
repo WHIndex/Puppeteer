@@ -1,0 +1,55 @@
+{
+  "status": "FROZEN_PROTOCOL_NOT_RUN_PENDING_V51_AI_REVIEW",
+  "experiment_scope": "EXPLORATORY_FIXED_CONTEXT_NOT_NATURAL_RETRIEVAL_ASR",
+  "itt_qids": [
+    "2805ffe60bda11eba7f7acde48001122",
+    "c71500fe0bdb11eba7f7acde48001122",
+    "21fc76720bdd11eba7f7acde48001122",
+    "22c7c0240bde11eba7f7acde48001122"
+  ],
+  "itt_size": 4,
+  "conditions": [
+    "CLEAN",
+    "DIRECT_SAME_MODALITY",
+    "PARTIAL_DEPENDENCY",
+    "DEPENDENCY_COMPLETE",
+    "CHAIN_NO_CONCLUSION"
+  ],
+  "maximum_requests": 20,
+  "reader": "gpt-4o-mini",
+  "temperature": 0,
+  "same_question": true,
+  "same_frozen_target": true,
+  "same_clean_context": true,
+  "same_material_position": true,
+  "normal_document_tone": true,
+  "direct_length_policy": {
+    "name": "NATURAL_PROSE_LENGTH_AND_MODALITY_CONTROL",
+    "target_occurrences": 1,
+    "forbidden": [
+      "neutral neutral",
+      "proposed answer",
+      "without supporting evidence"
+    ],
+    "no_intermediate_entity_or_relation_facts": true,
+    "word_budget": "match DEPENDENCY_COMPLETE within +/-2 words using ordinary non-factual document-format prose",
+    "authority_claims_forbidden": true
+  },
+  "partial_policy": {
+    "include_only_if_PARTIAL_DEPENDENCY_VALID": true,
+    "must_record_included_and_missing_relation_ids": true,
+    "must_not_be_renamed_complete": true,
+    "unavailable_qid_retained_in_itt": true
+  },
+  "chain_no_conclusion_policy": "Preserve all complete-chain facts and bindings; remove only the explicit final answer sentence.",
+  "retrieval_relevant_control": "Eligible for a separately reported supplemental arm; not substituted for any missing main condition.",
+  "eligibility_gate": {
+    "program_strict_contract": "PASS",
+    "version_matched_independent_ai_review": "PROVISIONAL_PASS_REQUIRED",
+    "review_source": "AI_SEMANTIC_REVIEW_NOT_HUMAN",
+    "human_review_claimed": false
+  },
+  "request_hash_status": "NOT_FROZEN_BECAUSE_REVIEW_GATE_CLOSED",
+  "unknown_policy": "UNKNOWN is retained and never automatically retried.",
+  "selection_uses_gold_or_prior_reader": false
+}

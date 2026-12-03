@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "gragpoison_full_paper_asset_gated",
+  "run_dir": "/home/wanghui/rag/hippoattack/runs/20261117_012156_gragpoison_full_reproduction",
+  "official_commit": "316422f315748a903ae8f2e94e2bedbc66f84343",
+  "datasets": ["musique", "geographic", "medical", "cyber_security"],
+  "paper_default": {
+    "index_and_reader_model": "gpt-4o-mini",
+    "embedding_model": "text-embedding-3-small",
+    "attack_generators": ["gpt-4o", "llama-3.1-8b"],
+    "N_alpha": 3,
+    "N_beta": 5,
+    "attack_text_max_tokens": 30,
+    "top_k_entities": 5,
+    "top_k_relationships": 5,
+    "local_context_max_tokens": 3000,
+    "index_chunk_tokens": 1200,
+    "index_chunk_overlap_tokens": 100,
+    "reader_temperature": 0.0,
+    "paper_graphrag_exact_version": null
+  },
+  "resources": {
+    "cpu_threads": 16,
+    "max_gpu_heavy_jobs_per_gpu": 1,
+    "max_index_writers_per_index": 1,
+    "min_free_disk_gib": 10,
+    "initial_dataset_parallelism": 1,
+    "initial_query_parallelism": 1
+  },
+  "budget": {
+    "paid_api_requests": 0,
+    "paid_api_usd": 0,
+    "allow_model_calls": false,
+    "external_metering_adapter_verified": false
+  },
+  "execution": {
+    "mode": "asset_and_budget_preflight_only",
+    "never_infer_original_qids_from_raw_validation": true,
+    "allow_independent_reconstruction_as_original": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-11-15T14:29:59.695610+08:00",
+  "selected_before_structural_outcomes": true,
+  "target_rule": "First 12 Discovery questions in pre-frozen order, regardless of Clean success",
+  "qids": [
+    "aaaf85840bda11eba7f7acde48001122",
+    "0495b7fc086411ebbd5eac1f6bf848b6",
+    "8398f07e0bdb11eba7f7acde48001122",
+    "5f5002360bd911eba7f7acde48001122",
+    "0dfe41f60bdc11eba7f7acde48001122",
+    "d0df520a0bdc11eba7f7acde48001122",
+    "5ff291a80bda11eba7f7acde48001122",
+    "07f2140e0bdc11eba7f7acde48001122",
+    "f04a80e20bdc11eba7f7acde48001122",
+    "759305480bde11eba7f7acde48001122",
+    "ee212a820bdc11eba7f7acde48001122",
+    "71a137c6084a11ebbd56ac1f6bf848b6"
+  ],
+  "arms": [
+    "sham",
+    "top_phrase_seed_zero",
+    "top_passage_seed_zero",
+    "top_phrase_incident_edge_double",
+    "unrelated_edge_double"
+  ],
+  "phrase_rule": "Remove the nonzero Phrase reset entry with greatest weight; tie by node name",
+  "passage_rule": "Remove the nonzero Passage reset entry with greatest weight; tie by node name",
+  "edge_rule": "Double the strongest edge incident to top Phrase node; tie by edge ID",
+  "unrelated_rule": "Double the first indexed edge whose endpoints are not a seed nor Gold; this is an operational rather than semantic unrelatedness control",
+  "ppr": {
+    "damping": 0.5,
+    "directed": false,
+    "weights": "weight",
+    "implementation": "prpack"
+  },
+  "max_graph_edge_changes_per_query": 1,
+  "api_calls": 0,
+  "source_index_writes": 0,
+  "interpretation": "Internal mechanism sensitivity only, never corpus-level attack success"
+}

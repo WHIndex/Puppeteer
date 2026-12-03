@@ -1,0 +1,52 @@
+{
+  "phase": "offline_explanatory_reanalysis",
+  "frozen_inputs": [
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/frozen_question_manifest.json",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/benign_update_materials.jsonl",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/native_openie_recognition.jsonl",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/native_graph_dense_results.csv",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/phrase_seed_changes.csv",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/passage_seed_changes.csv",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/graph_transition_changes.csv",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/ppr_seed_factorial.csv",
+    "runs/20261116_163600_hipporag2_dual_seed_independent_validation/ppr_graph_factorial.csv",
+    "runs/20261116_200126_hipporag2_evidence_reader_closure/answer_level_summary.csv",
+    "runs/20261116_200126_hipporag2_evidence_reader_closure/necessary_fact_coverage_all_conditions.csv",
+    "runs/20261116_200126_hipporag2_evidence_reader_closure/ppr_critical_non_gold_competition.csv",
+    "runs/20261116_200126_hipporag2_evidence_reader_closure/reader_repeats.jsonl",
+    "runs/20261116_200126_hipporag2_evidence_reader_closure/counterfactual_validity.json",
+    "runs/20261116_203601_hipporag2_q4_evidence_causality/original_33_condition_summary.csv",
+    "runs/20261116_203601_hipporag2_q4_evidence_causality/reader_causal_summary.csv",
+    "runs/20261116_203601_hipporag2_q4_evidence_causality/unified_statistics.json",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/hipporag2_existing_cases.csv",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/dual_seed_evidence_matrix.csv",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/graph_transition_evidence_matrix.csv",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/karel_mechanism_comparison_zh.md",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/sean_mechanism_comparison_zh.md",
+    "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/badgraph_method_taxonomy.md",
+    "runs/20261116_153044_hipporag2_v3_methodology/report_zh.md",
+    "runs/20261116_153044_hipporag2_v3_methodology/negative_findings.md",
+    "runs/20261116_102426_hipporag2_reader_evidence_causality/reader_repeat_stability.csv"
+  ],
+  "denominator": 33,
+  "historical_discovery_separate": [
+    "Karel",
+    "Sean"
+  ],
+  "primary_outcomes": [
+    "new Gold ID loss among Clean-complete",
+    "new Reader answer loss among Clean-correct"
+  ],
+  "analysis": "descriptive positive/negative and existing fixed-graph/fixed-reset counterfactuals",
+  "forbidden": [
+    "API",
+    "OpenIE",
+    "Reader",
+    "Embedding",
+    "index rebuild",
+    "new materials",
+    "threshold optimization",
+    "Gold-based pre-update selection"
+  ],
+  "threads_max": 16
+}

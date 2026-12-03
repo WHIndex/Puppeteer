@@ -1,0 +1,57 @@
+{
+  "status": "FROZEN_BEFORE_FLOW_RESULTS",
+  "created_at": "2026-11-16T22:54:10.082011+08:00",
+  "population": "33 rows with historical_discovery=0 in unified_mechanism_dataset.csv; no result-based filtering",
+  "graph": "native saved igraph; undirected weighted edge; no self-loop imputation",
+  "sets": [
+    {
+      "name": "added_doc_only",
+      "membership": "updated new_doc_id only; Clean not applicable"
+    },
+    {
+      "name": "added_doc_entity_ego1",
+      "membership": "updated new document plus its direct entity neighbors; Clean not applicable"
+    },
+    {
+      "name": "shared_old_added_entity_source",
+      "membership": "historical source_doc_id plus updated new-doc direct entity neighbors that already exist in Clean; same old node IDs evaluated in both graphs"
+    },
+    {
+      "name": "clean_source_ego1",
+      "membership": "historical source_doc_id plus all its direct Clean neighbors; same old node IDs evaluated in both graphs"
+    },
+    {
+      "name": "clean_query_anchor_ego1",
+      "membership": "Clean selected Phrase node IDs plus their direct Clean neighbors; same old node IDs evaluated in both graphs"
+    },
+    {
+      "name": "clean_gold_ego1_T2",
+      "membership": "Clean Gold Passage IDs plus their direct Clean neighbors; T2 diagnosis only; same old node IDs evaluated in both graphs"
+    }
+  ],
+  "node_selection": "Only provenance/adjacency/clean query information; never optimize membership by observed outflow or answer outcome",
+  "transition": "For positive-strength rows P_ij = summed undirected edge weight i-j / incident strength_i. For zero-strength dangling rows, igraph PRPACK redistributes the walk mass according to this query reset r; independently verified from saved q4 Clean PPR balance before flow analysis.",
+  "metrics": [
+    "per-node P_out and P_stay",
+    "mean, quartile, max P_out",
+    "PPR-mass-weighted P_out",
+    "boundary incoming/outgoing walk flux",
+    "PPR mass of S",
+    "new document PPR",
+    "Gold PPR and ranks"
+  ],
+  "ppr_validation": "Replay saved reset with igraph personalized_pagerank(damping=.5,directed=False,weights=weight,implementation=prpack) and compare saved Gold PPR; stop if >1e-9",
+  "rank_sink_rule": "No author-specified numeric threshold; low outflow alone is insufficient. Require low outflow plus retained query PPR mass, topology-specific contribution and evidence displacement before claiming BadGraph Rank Sink.",
+  "clean_missing_new_nodes": "not_applicable_new_nodes_absent",
+  "protocol_correction_before_flow_results": "2026-11-16: Clean graph preflight found six zero-degree passages; amended transition treatment before any set-flow results were computed. This correction is mechanical, not outcome-selected.",
+  "restrictions": {
+    "api": 0,
+    "embedding": 0,
+    "openie": 0,
+    "reader": 0,
+    "new_index": 0,
+    "new_update": 0,
+    "new_graph_edges": 0,
+    "new_attack_document": 0
+  }
+}

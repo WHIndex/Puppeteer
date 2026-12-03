@@ -1,0 +1,2 @@
+# API credentials are inherited, never recorded.
+nohup /home/anaconda/envs/hippoattack/bin/python -u /home/wanghui/rag/hippoattack/experiments/entity_identity_confusion_2wiki/scheduler.py --run-dir /home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign --gpus 0 1 --poll-seconds 30 --min-free-mib 32000 --max-workers 2 > /home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign/logs/20261113_235711_identity_confusion_2wiki_campaign.nohup.log 2>&1 < /dev/null &

@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "selected_source_files": 7793,
+  "eligible_source_files": 7793,
+  "missing_eligible_files": 0,
+  "source_drift_files": 0,
+  "credential_scan_findings": 0,
+  "python_files_checked": 4250,
+  "new_python_parse_errors": 0,
+  "preexisting_python_parse_errors": [
+    {
+      "path": "runs/20261116_235430_badgraph_native_e2e_reproduction/sources/fast_graphrag_upstream/benchmarks/graph_benchmark.py",
+      "error_type": "SyntaxError",
+      "line": 171
+    },
+    {
+      "path": "runs/20261116_235430_badgraph_native_e2e_reproduction/sources/fast_graphrag_upstream/benchmarks/lightrag_benchmark.py",
+      "error_type": "SyntaxError",
+      "line": 176
+    },
+    {
+      "path": "runs/20261116_235430_badgraph_native_e2e_reproduction/sources/fast_graphrag_upstream/benchmarks/nano_benchmark.py",
+      "error_type": "SyntaxError",
+      "line": 176
+    },
+    {
+      "path": "runs/20261116_235430_badgraph_native_e2e_reproduction/sources/fast_graphrag_upstream/benchmarks/vdb_benchmark.py",
+      "error_type": "SyntaxError",
+      "line": 328
+    }
+  ],
+  "offline_tests": [
+    {
+      "suite": "validation_infrastructure",
+      "returncode": 0,
+      "tests": 62
+    },
+    {
+      "suite": "paper_table_regressions",
+      "returncode": 0,
+      "tests": 13
+    }
+  ],
+  "model_calls": 0,
+  "gpu_allocations": 0,
+  "full_experiment_rerun": false,
+  "python_runtime": "3.11.11"
+}

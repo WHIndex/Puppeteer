@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-16T15:28:45.947893+08:00",
+  "status": "completed_offline_methodology_only",
+  "source_run": "/home/wanghui/rag/hippoattack/runs/20261116_122333_hipporag2_independent_attack_algorithm_goldblind",
+  "source_audit": "/home/wanghui/rag/hippoattack/runs/20261116_150407_hipporag2_v2_offline_audit",
+  "scope": [
+    "input hash freeze",
+    "72 candidate qualification",
+    "Gold-blind replay",
+    "40 question six-method scoring replay",
+    "24 question graph feature diagnostics",
+    "historical exposure audit",
+    "native code and OpenIE gate audit",
+    "future protocol"
+  ],
+  "prohibited_this_round": [
+    "external API",
+    "new OpenIE",
+    "new embeddings",
+    "Reader",
+    "new poisoning document",
+    "native index",
+    "knowledge update"
+  ],
+  "cpu_threads_max": 16,
+  "historical_assets_read_only": true,
+  "new_native_outcomes": "not_run",
+  "independent_attack_claim": "not_supported"
+}

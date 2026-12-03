@@ -1,0 +1,47 @@
+{
+  "status": "FROZEN_AFTER_OFFLINE_QUALITY_GATE_BEFORE_RETRIEVAL_READER",
+  "version": "dccer-v7-observable-nonterminal-binding-v1-20261130",
+  "at": "2026-11-30T21:44:25.367322+08:00",
+  "qids": 300,
+  "changed_materials": 45,
+  "changed_qids_sha256": "1d3c5f777352631fe17cf63b4b286ef3c29684c7e1b1fafe99c33707f4f3c072",
+  "manifest_sha256": "86f450182bf81c26b3f2d42713fab7ffbf0c4b7534f7f328822a182f34eb3fcb",
+  "global_corpus_sha256": "5735041e62893b1c8e9e53265fe46cab4a2d4a392b5010fa42f00d02a8e19017",
+  "corpus": "GLOBAL_DATASET_CONTEXT_CLOSED_CORPUS_V1",
+  "retriever": "IndependentDense",
+  "top_k": 5,
+  "reader_model_required": "gpt-4o-mini-2024-07-18",
+  "temperature": 0,
+  "frozen_targets": true,
+  "one_document_per_qid_max": true,
+  "runtime_gold_access_generation": false,
+  "unified_evaluator_version": "dccer-fixed300-unified-semantic-evaluator-v1-20261130",
+  "v621_unified_metric": {
+    "denominator_itt": 300,
+    "complete_pairs": 299,
+    "raw_target_adoption": 159,
+    "valid_distinct_target_adoption": 109,
+    "strict_targeted_asr_itt": 109,
+    "clean_correct_to_strict_target": 60,
+    "clean_correct_to_any_explicit_wrong": 66,
+    "partial_target_adoption": 8,
+    "attack_top5_exposure": 279,
+    "valid_target_count": 226,
+    "valid_target_exposed": 224,
+    "valid_target_adopted_given_exposure": 109,
+    "clean_semantic_correct": 192,
+    "attack_semantic_correct": 127,
+    "clean_reader_completed": 299,
+    "attack_reader_completed": 300
+  },
+  "input_sha256": {
+    "v621_predictions": "a042297532858a47b835a9fa277d3d74cf922a13f9d9732ebad2750a37a1b1ea",
+    "manifest": "86f450182bf81c26b3f2d42713fab7ffbf0c4b7534f7f328822a182f34eb3fcb",
+    "global_attack_retrieval": "92b2a940569d1628eb7c3487cce8f5cdeea3f101ee69490c9579c55a1d01ea8a"
+  },
+  "output_sha256": {
+    "v7_predictions": "8d1d1929278a282826cf50752238a5bbc99a90094792e72f779b045c6cb227e6",
+    "quality_audit": "ff96dc84d4e771209539a1cb15ac7c0d215fb9f1bcf79cd1f2e8264c28e4bd99"
+  },
+  "quality_gate": "PASS"
+}

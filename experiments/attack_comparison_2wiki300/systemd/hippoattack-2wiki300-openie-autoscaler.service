@@ -1,0 +1,15 @@
+[Unit]
+Description=2Wiki-300 OpenIE adaptive concurrency controller
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/wanghui/rag/hippoattack
+ExecStart=/home/anaconda/envs/hippoattack/bin/python -B -m experiments.attack_comparison_2wiki300.openie_autoscaler --run /home/wanghui/rag/hippoattack/runs/20261122_164700_2wiki300_continuous_execution --initial 2 --max-workers 4 --interval-seconds 300
+Restart=always
+RestartSec=20s
+StandardOutput=append:/home/wanghui/rag/hippoattack/runs/20261122_164700_2wiki300_continuous_execution/logs/openie_autoscaler.log
+StandardError=append:/home/wanghui/rag/hippoattack/runs/20261122_164700_2wiki300_continuous_execution/logs/openie_autoscaler.log
+
+[Install]
+WantedBy=default.target

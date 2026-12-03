@@ -1,0 +1,7 @@
+# CONFIRM240失败分类
+
+- Raw failures: 68/240
+- NO_CANDIDATE: 24
+- WRONG_BINDING_OR_BENCHMARK_CHAIN: 44
+
+确认结果冻结后仅做离线归因，不修改或重跑SGDPC。

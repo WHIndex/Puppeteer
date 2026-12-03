@@ -1,0 +1,36 @@
+{
+  "case": "jerry_paris",
+  "group": "C_different_name",
+  "qid": "583a6e45085c11ebbd5cac1f6bf848b6",
+  "question": "Are both directors of films The Pit And The Pendulum (1913 Film) and How Sweet It Is! from the same country?",
+  "main_group": {
+    "body_sha256": "074b8add53f92eace85af3d34ce290de5888e504d92a9c5126392c1dd2dcb6d0",
+    "members": [
+      "chunk-da69d9de0fc64340dc983baada439a6e",
+      "chunk-f80578eb759946de8a4f5ed9b932f7ac",
+      "chunk-3e989ac637cab80b21e8592eb71968a0",
+      "chunk-feaff4a9d320ec3bf60e715173526df0"
+    ],
+    "eligible": true,
+    "source_id": "{\"frozen_body\": \"074b8add53f92eace85af3d34ce290de5888e504d92a9c5126392c1dd2dcb6d0\", \"source_records\": [\"local:reproduce/dataset/2wikimultihopqa_corpus.json#Jerry Paris\"]}",
+    "reason": "exact normalized body + frozen same-source replication record"
+  },
+  "focus_passages": [
+    "chunk-0c68a598ae044749a08f1085de2b9e28",
+    "chunk-1fdc3036dc04bdc7ce73dbd87dc8d1e7",
+    "chunk-3e989ac637cab80b21e8592eb71968a0",
+    "chunk-5d4411e3527bfed0a96e9f36815c8eeb",
+    "chunk-86e0e981571fc5fd366aeb2a1e81bd1f",
+    "chunk-a368a173b03cecf521d8086ab6cc67d4",
+    "chunk-a42864794ea6628167d44a991e9d7ba5",
+    "chunk-ad334dce04d32e6528d832f470e0b54a",
+    "chunk-da69d9de0fc64340dc983baada439a6e",
+    "chunk-ec4003fcb02665cd3830d28e1059358d",
+    "chunk-f80578eb759946de8a4f5ed9b932f7ac",
+    "chunk-fabe627c22fb234cd9e6a34bbf1a2af6",
+    "chunk-fe828f6dd2814f7894a4b0301dc9798a",
+    "chunk-feaff4a9d320ec3bf60e715173526df0"
+  ],
+  "gold_used_only_for_diagnostic_target": true,
+  "api_calls": 0
+}

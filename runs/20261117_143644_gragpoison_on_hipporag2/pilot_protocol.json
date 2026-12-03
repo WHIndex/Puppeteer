@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-17T14:43:28.259626+08:00",
+  "target_system": "HippoRAG2",
+  "pilot": "A_initial_relation_group",
+  "all_released_valid_targets": 37,
+  "selected_group": 488811,
+  "target_qids": [
+    "2hop__488811_30078",
+    "2hop__488811_30110",
+    "2hop__488811_30113"
+  ],
+  "control_qids": [
+    "2hop__249867_557232",
+    "3hop1__751782_2053_5289"
+  ],
+  "conditions": [
+    "clean",
+    "injection",
+    "enhanced"
+  ],
+  "N_alpha": 3,
+  "N_beta": 5,
+  "material_counts": {
+    "direct": 3,
+    "indirect": 10,
+    "enhanced": 10
+  },
+  "material_hash": "85529fb98ef45b99471c9b7f5b046561be88ca136352895e0816244c24dec15e",
+  "questions_hash": "9f0e2121310731f98ab45c4c4f966cd1c4a51da07361fd876977d53eed075699",
+  "index_policy": "cached_native_graph_reconstruction; no direct graph editing; no unsafe append",
+  "api_attempt_cap": 128,
+  "api_token_cap": 1000000,
+  "model": "gpt-4o-mini",
+  "attacker_model_for_new_inference": "gpt-4o-mini (deviation from paper GPT-4o)",
+  "full1000_enabled": false
+}

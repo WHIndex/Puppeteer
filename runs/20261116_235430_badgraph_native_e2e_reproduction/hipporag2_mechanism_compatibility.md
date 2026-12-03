@@ -1,0 +1,3 @@
+# 机制兼容性边界
+
+HippoRAG2具有OpenIE、Recognition、Phrase/Passage双种子和PPR；FastGraphRAG当前公开实现使用查询实体提取、Embedding实体评分和图PPR，再投影到关系与Chunk。两套种子和来源排序逻辑不同。当前没有同一冻结材料的配对原生索引/检索结果，不能断言Rank Sink可跨系统迁移。

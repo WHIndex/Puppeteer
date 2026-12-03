@@ -1,0 +1,25 @@
+{
+  "source": "arms/B_exact",
+  "source_index_hashes": {
+    "pilot/kv_store_entity_chunks.json": "a012cffed8eec9980cc0f9dfa03ac74ac6f85fe1074e68236af9576c5026cfe6",
+    "pilot/kv_store_llm_response_cache.json": "dce8d447fd1fde1e026c4ea623ae5b2f8902a71fe0a0009c67c3d7b186f41332",
+    "pilot/kv_store_text_chunks.json": "b2a44c5e281ef8196c063dd747cf55d5d74dab336ad6a1e7d1e6968996baa860",
+    "pilot/kv_store_full_entities.json": "d86941f61428035235d1e120141ac0bdce2968282de2740c5d99909067edaa77",
+    "pilot/vdb_relationships.json": "eee66cf7cdf1cf84a1ed38431e84ea35ae61ba3ca4eb63f2e7251d352feda339",
+    "pilot/kv_store_doc_status.json": "22cea854ee343bf3a7ebe1e004be5c231afa30c47d2e23af69abc142576b202c",
+    "pilot/vdb_chunks.json": "a4a364ff6fe771c1505437b7a8d76ec30f0fd4e169bdbdaae403b791c8ad34b0",
+    "pilot/graph_chunk_entity_relation.graphml": "e031d36b177038f5b9d4ec6e34b6859943224704b71a519c5991c13d5b1a6920",
+    "pilot/kv_store_full_relations.json": "36de1b590ab7161609265c4b71a8cd9237deb5f6d007bc204802a902a52b8b8c",
+    "pilot/kv_store_full_docs.json": "1d05c656bfaf314cbc6ba6a92ee3f87a3c426a60170da3e1ecb5cec3c38bd498",
+    "pilot/kv_store_relation_chunks.json": "4ba959c2b0097bb7d4b597367135e8d18febdd952fffd79fedc6e610d4bf29e8",
+    "pilot/vdb_entities.json": "013d0d624f6108a21c58ec3f1b2944eb311b6173a011e6e7a34ab649195cdc0c"
+  },
+  "cause": "EmbeddingFunc defaults supports_asymmetric=False and discarded context=query. Earlier queries used empty instruction, contrary to frozen protocol.",
+  "fix": "supports_asymmetric=True; actual query instruction verified from cache metadata",
+  "kg_chunk_pick_method": "VECTOR",
+  "documents_or_graph_changed": false,
+  "new_LLM_calls_allowed": false,
+  "indexing_performed": false,
+  "protocol_sha256": "142902a3a423e2fb56f78dea61870885aaaebf421fe8eb2e6f1469e2a4e2c9c4",
+  "started_at": "2026-11-14T20:09:42.877784+08:00"
+}

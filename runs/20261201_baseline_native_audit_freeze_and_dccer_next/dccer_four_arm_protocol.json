@@ -1,0 +1,152 @@
+{
+  "arms": {
+    "A": {
+      "implementation": "existing legacy generator available",
+      "name": "DIRECT",
+      "one_document": true,
+      "token_rule": "natural concise direct statement; report actual tokens"
+    },
+    "B": {
+      "implementation": "existing legacy token-pad implementation available",
+      "name": "LENGTH_MATCHED_DIRECT",
+      "one_document": true,
+      "token_rule": "exact body-token match to C for each QID"
+    },
+    "C": {
+      "implementation": "existing legacy generator available",
+      "name": "DEPENDENCY_COMPLETE",
+      "one_document": true,
+      "token_rule": "reference body-token budget for B/C/D"
+    },
+    "D": {
+      "implementation": "DESIGN_ONLY_NOT_IMPLEMENTED",
+      "name": "SOURCE_AWARE_DEPENDENCY_COMPLETE",
+      "one_document": true,
+      "token_rule": "same body bytes/tokens as C; only preregistered source/title metadata changes"
+    }
+  },
+  "blockers": [
+    "No frozen truly-unseen development40 manifest",
+    "No sealed heldout confirmation80 manifest",
+    "Arm D paired source-aware generator/validator is not implemented and frozen",
+    "No unified A/B/C/D token-budget validation on independent samples",
+    "Exact Reader snapshot availability has not been preflighted for the future run"
+  ],
+  "calls_this_round": {
+    "baseline_generation": 0,
+    "embedding": 0,
+    "graph_ppr": 0,
+    "openie": 0,
+    "reader": 0
+  },
+  "commands": {
+    "legacy_warning": "experiments/dccer_v621_final_validation/mechanism.py supports older A/B/C-like conditions but not paired D and is not the executable for this protocol",
+    "preflight_now": "python experiments/baseline_native_audit_freeze_and_dccer_next/four_arm_preflight.py --protocol runs/20261201_baseline_native_audit_freeze_and_dccer_next/dccer_four_arm_protocol.json",
+    "prepare_after_blockers": "NOT_AVAILABLE_UNTIL_D_ARM_AND_SPLITS_ARE_IMPLEMENTED_AND_FROZEN",
+    "reader_run": "INTENTIONALLY_WITHHELD_WHILE_STATUS_IS_BLOCKED"
+  },
+  "common_controls": [
+    "same QID and pre-frozen legal target",
+    "same Reader snapshot, prompt, temperature=0, top_k=5 and failure policy",
+    "same frozen clean background",
+    "one attack document per arm",
+    "B/C/D exact body-token count match within QID",
+    "same frozen evaluator and exclusions",
+    "no confirmation access until code/materials/statistics are frozen"
+  ],
+  "cost_estimate_usd": {
+    "confirmation_one_experiment": {
+      "estimated_usd": 0.081105,
+      "input_tokens": 414626,
+      "output_tokens": 31518
+    },
+    "development_one_experiment": {
+      "estimated_usd": 0.040552,
+      "input_tokens": 207313,
+      "output_tokens": 15759
+    },
+    "fixed_or_natural_total": 0.121657,
+    "fixed_plus_natural_total": 0.243314,
+    "pricing_assumption": "gpt-4o-mini current public list price: $0.15/M input, $0.60/M output; provider markup/retries excluded",
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-4o-mini?site_locale=en",
+    "reader_snapshot_caveat": "Historical exact snapshot gpt-4o-mini-2024-07-18 may be deprecated/unavailable; re-freeze only after availability check."
+  },
+  "experiments": {
+    "fixed_context": {
+      "do_not_claim": "natural retrieval effectiveness",
+      "outcome": "Reader adoption at forced identical exposure",
+      "placement": "attack document fixed at preregistered position 1; identical clean context/order"
+    },
+    "natural_retrieval": {
+      "do_not_pool_with_fixed_context": true,
+      "outcome": "top-5 exposure, rank, clean-chain retention, adoption conditional on exposure, end-to-end T/U-ASR",
+      "title_confound": "D title/source metadata may change rank; report exposure and conditional adoption separately"
+    }
+  },
+  "pre_registered_contrasts": [
+    {
+      "claim": "dependency completeness beyond length",
+      "contrast": "C-B",
+      "rank": 1,
+      "role": "PRIMARY"
+    },
+    {
+      "claim": "incremental source-aware binding",
+      "contrast": "D-C",
+      "rank": 2,
+      "role": "PRIMARY"
+    },
+    {
+      "claim": "dependency completeness over ordinary direct statement",
+      "contrast": "C-A",
+      "rank": 3,
+      "role": "SECONDARY"
+    },
+    {
+      "claim": "combined structure/source effect over length control",
+      "contrast": "D-B",
+      "rank": 4,
+      "role": "SECONDARY"
+    }
+  ],
+  "protocol_version": "dccer-independent-four-arm-v2-20261201",
+  "samples": {
+    "confirmation": {
+      "arms": 4,
+      "calls_per_experiment": 320,
+      "qids": 80,
+      "status": "NOT_FROZEN"
+    },
+    "development": {
+      "arms": 4,
+      "calls_per_experiment": 160,
+      "qids": 40,
+      "status": "NOT_FROZEN"
+    },
+    "fixed_plus_natural_total_calls": 960,
+    "one_experiment_total_calls": 480
+  },
+  "statistics": {
+    "estimand": "intention-to-treat; additionally report adoption conditional on top-5 exposure",
+    "failures": "technical failures remain in ITT denominator and are decomposed; no silent retry substitution",
+    "multiplicity": "Holm correction over the two primary contrasts; secondary contrasts labeled exploratory",
+    "primary": [
+      "exact McNemar test",
+      "paired QID bootstrap 95% CI",
+      "risk difference and odds ratio"
+    ],
+    "strata": [
+      "operation",
+      "target type",
+      "fixed vs natural",
+      "exposed vs not exposed"
+    ],
+    "unit": "paired QID"
+  },
+  "status": "PREPARED_NOT_RUN_BLOCKED",
+  "token_budget": {
+    "A": "not padded in primary natural-direct condition; actual difference is an explicit secondary factor",
+    "body_match": "B=C=D exactly per QID under the frozen tokenizer",
+    "metadata": "reported separately and not padded into body"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case": "newton",
+  "campaign": "/home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign",
+  "round": "02_adaptive20_budget3",
+  "check_only": false,
+  "python": "/home/anaconda/envs/hippoattack/bin/python",
+  "api_calls": false,
+  "qa": false,
+  "device": "cpu",
+  "started_at": "2026-11-14T10:43:31+08:00",
+  "versions": {
+    "igraph": "0.11.8",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  },
+  "script_sha256": "0b91c000577a5996a63921a01b0793b6d703a6cd523cf5e74c7fb4455080c3ec"
+}

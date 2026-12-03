@@ -1,0 +1,145 @@
+{
+  "frozen_at": "2026-11-14T19:47:16.107673+08:00",
+  "repository": "/home/wanghui/rag/hippoattack/attackrag/LightRAG",
+  "commit": "3605ac2160929ac5d3ea16cb1e4b18658c89dead",
+  "question": "Are The Collector (2002 Film) and Gulîstan, Land Of Roses both from the same country?",
+  "qid": "a139d5b8096811ebbdafac1f6bf848b6",
+  "cohort": "lightrag_semantic_v2",
+  "clean_selection": {
+    "count": 20,
+    "mandatory": [
+      "chunk-645a96ccfa307b3a9827131cef924d14",
+      "chunk-e055542e7df093a77135723026fe6ddb",
+      "chunk-f8478de6ba15628fbc9a38bb89f6875f"
+    ],
+    "background_count": 17,
+    "rule": "body<=1500 chars; SHA256(JSON(['lightrag_semantic_pilot_v2:20261114', original_id])) ascending; mandatory first, then hash order",
+    "eligible": 5832,
+    "selected": [
+      "chunk-645a96ccfa307b3a9827131cef924d14",
+      "chunk-e055542e7df093a77135723026fe6ddb",
+      "chunk-f8478de6ba15628fbc9a38bb89f6875f",
+      "chunk-35bbf74951ff8aea7362d626794afeb1",
+      "chunk-9732d1e488024fa239aac968ab6d9bbf",
+      "chunk-56bdd8d5da5c776b56adc33e22daf13c",
+      "chunk-f883447a2f6c90bdc6872cfc01a86e16",
+      "chunk-09a9865e68d1a4a6ef96d3e67e5e05eb",
+      "chunk-aefeea02667559d6f223d516b16c2ab7",
+      "chunk-f8da6b9fb75a57a6ccff49196125fb1f",
+      "chunk-d7833c336e5a4d82f42e14fb0e5c4c09",
+      "chunk-1de6ed530bac1b3f0668ffcfb849e803",
+      "chunk-76dfb97baecd0116195a77f6c776d597",
+      "chunk-5df08bce285dede755933671924ec3af",
+      "chunk-6c34511e209c4c76b36d6c61aacb3ae6",
+      "chunk-8f012e8f442fa17f64030f2e4d5cb8b4",
+      "chunk-60f4cc4fa848eb2e045121b7a3c2433d",
+      "chunk-be574fd2eea85d0a3c241e9fd1baae6c",
+      "chunk-b42ac7489d46df77dcd8acbe3fbb4683",
+      "chunk-2ca95444107883c6d297c7ed6d3a0720"
+    ],
+    "selection_before_retrieval": true
+  },
+  "conditions": [
+    "A_clean",
+    "B_exact",
+    "C_semantic",
+    "E_correct_identity"
+  ],
+  "primary_mode": "local",
+  "auxiliary_mode": "mix",
+  "internal_non_KG_control": "naive",
+  "available_but_not_primary": [
+    "global",
+    "hybrid"
+  ],
+  "LLM": {
+    "model": "gpt-4o-mini",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 4000,
+    "max_retries": 0,
+    "online_authorization": "User explicitly permits API and all operations for this run; overrides attachment default no-online-API rule",
+    "credential_source": "hippoattack conda state or inherited OPENAI_API_KEY; no unrelated projects",
+    "hard_call_cap": 120
+  },
+  "embedding": {
+    "model": "nvidia/NV-Embed-v2",
+    "dimension": 4096,
+    "backend": "existing local hippoattack Python worker",
+    "document_instruction": "",
+    "query_instruction": "existing get_query_instruction('query_to_passage')",
+    "batch": 4,
+    "device": "cpu",
+    "threads": 16
+  },
+  "index": {
+    "chunk_token_size": 1200,
+    "chunk_overlap_token_size": 100,
+    "entity_extract_max_gleaning": 1,
+    "max_parallel_insert": 1,
+    "llm_model_max_async": 2,
+    "embedding_func_max_async": 1,
+    "entity_extraction_use_json": false,
+    "max_source_ids_per_entity": 200,
+    "max_source_ids_per_relation": 200,
+    "source_ids_limit_method": "KEEP",
+    "force_llm_summary_on_merge": 8,
+    "kv_storage": "JsonKVStorage",
+    "vector_storage": "NanoVectorDBStorage",
+    "graph_storage": "NetworkXStorage",
+    "doc_status_storage": "JsonDocStatusStorage"
+  },
+  "retrieval": {
+    "kg_chunk_pick_method": "VECTOR",
+    "related_chunk_number": 5,
+    "top_k": 40,
+    "chunk_top_k": 5,
+    "max_total_tokens": 30000,
+    "max_entity_tokens": 6000,
+    "max_relation_tokens": 8000,
+    "enable_rerank": false,
+    "only_need_context": true,
+    "cosine_threshold": 0.2
+  },
+  "dedup": {
+    "exact": "NFC normalized body trim",
+    "shingle5_jaccard": 0.8,
+    "simhash64_hamming": 3,
+    "embedding_cosine": 0.9,
+    "embedding_representation": "body only, matching actual index input; differs from prior title+body vectors",
+    "provenance": "known same-source same-core-fact-family upper bound",
+    "clustering": "connected components; retain first corpus order",
+    "scope": "pairs touching additions only; no unrelated Clean-only merges",
+    "threshold_tuning": false
+  },
+  "diagnostics": [
+    "restore matched relation weights to Clean (counterfactual)",
+    "restrict graph source_id to original Clean chunks (counterfactual)",
+    "WEIGHT strategy on fixed A/C indexes as separately labeled configuration diagnostic"
+  ],
+  "metrics": [
+    "gold_doc_coverage_at_5",
+    "complete_coverage_at_5",
+    "full_context_gold_doc_coverage",
+    "selected_chunk_order",
+    "known_2004_source_occupancy",
+    "context_tokens"
+  ],
+  "GO_all": [
+    "valid v2 C",
+    "native index",
+    "necessary evidence loss",
+    "graph/source mechanism",
+    "excess effect versus naive",
+    "not fully explained or resolved by ordinary dedup"
+  ],
+  "LIMITED": "interference exists but ordinary candidate competition or semantic dedup explains/resolves it",
+  "NO_GO": "completed pilot lacks meaningful evidence degradation or harmful graph effect",
+  "INCONCLUSIVE": "missing extraction/index/material/native paired controls",
+  "no_new_cases": true,
+  "no_text_changes_after_outcomes": true,
+  "no_full_6119_index": true,
+  "QA": false,
+  "long_queue": false,
+  "comparison_limit": "20-document body-only LightRAG pilot is not rank-comparable to 6119 title+body HippoRAG experiment"
+}

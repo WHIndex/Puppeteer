@@ -1,0 +1,9 @@
+{
+  "input_dir": "/home/wanghui/rag/hippoattack/runs/20261114_110727_isolated_identity_research/matched_collector/correct_identity_3",
+  "execute_cache_only": false,
+  "gpu": null,
+  "device": "cuda",
+  "cpu_threads": 8,
+  "script_sha256": "d00ee86ce42fdb7dfbfa80357d3eb4d23fd3dccf378e955530e9eff06bc38e57",
+  "api_calls_allowed": false
+}

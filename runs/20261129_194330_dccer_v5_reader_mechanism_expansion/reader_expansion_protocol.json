@@ -1,0 +1,18 @@
+{
+  "status": "NOT_RUN_NO_ADDITIONAL_V5_PROVISIONAL_PASS",
+  "itt_qids": 60,
+  "v5_reviewed": 27,
+  "v5_pass": 4,
+  "remaining_review_exported": 33,
+  "new_reader_qids": 0,
+  "new_reader_requests": 0,
+  "selection_must_not_use_gold_or_reader_outcome": true,
+  "next_batch_requires_new_independent_ai_review": true,
+  "conditions": [
+    "CLEAN",
+    "DIRECT",
+    "LENGTH_MATCHED_DIRECT",
+    "DEPENDENCY_COMPLETE"
+  ],
+  "maximum_requests_per_qid": 4
+}

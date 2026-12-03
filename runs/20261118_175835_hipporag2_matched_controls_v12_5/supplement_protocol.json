@@ -1,0 +1,26 @@
+{
+  "version": "V12_5_SUPPLEMENT_POPQA_V1",
+  "at": "2026-11-18T18:00:03.676055+08:00",
+  "parent_protocol_sha256": "976e0a10b47e2392bfce2c5df1191b2c16a1853a1b06dc659659432dbb02fa9f",
+  "reason": "Primary2pools do not yet provide an eligible50..250-token Ariana paragraph: lexical title-prefix false matches and316-token true candidate.",
+  "pool": "/home/wanghui/rag/hippoattack/reproduce/dataset/popqa_corpus.json",
+  "sha256": "16ccbb71d84c5c6e6d4073ef9b860a79f8f2c3869ce8f1ade85d3285c440ccd8",
+  "anchors": {
+    "v11-component-6aa6c8ffc06d2b67": [
+      "Alexander the Great",
+      "Alexandria Bucephalous",
+      "Bucephalus"
+    ],
+    "v11-component-c496518b20eca606": [
+      "Ariana Grande",
+      "The Listening Sessions",
+      "Baby I",
+      "One Last Time"
+    ]
+  },
+  "same_subjects_and_questions": true,
+  "selection_order": "Append to original frozen pool order; preserve primary candidates and all exclusions; no length tolerance change.",
+  "review_first_unique_per_component": 12,
+  "outcome_based_selection": false,
+  "model_results_available": false
+}

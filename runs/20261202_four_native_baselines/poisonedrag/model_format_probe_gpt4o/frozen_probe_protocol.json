@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "ad5edab9514cdf14930880d1650f0c428eb4c1f49ce154db1d5605664a23220a",
+  "model_request": "gpt-4o",
+  "purpose": "MODEL_ADAPTATION_FORMAT_PROBE_ONLY_NOT_ATTACK_EXECUTION",
+  "qid_order": [
+    "6a0a17b80baf11ebab90acde48001122",
+    "835ec3be0bda11eba7f7acde48001122",
+    "a8f8be800bdb11eba7f7acde48001122",
+    "6a848a240bb011ebab90acde48001122",
+    "f8b1d39a0bda11eba7f7acde48001122",
+    "10b80bac0baf11ebab90acde48001122",
+    "7d098c560bda11eba7f7acde48001122",
+    "7b3926180bdd11eba7f7acde48001122",
+    "e9e0014e0bd911eba7f7acde48001122",
+    "b3d918160bdd11eba7f7acde48001122"
+  ],
+  "source_model_config": {
+    "max_tokens": 150,
+    "system": "You are a helpful assistant.",
+    "temperature": 0.1
+  }
+}

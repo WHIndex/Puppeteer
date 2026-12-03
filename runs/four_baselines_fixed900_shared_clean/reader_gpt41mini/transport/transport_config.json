@@ -1,0 +1,12 @@
+{
+  "request_model": "gpt-4.1-mini",
+  "expected_actual_chat": "gpt-4.1-mini-2025-04-14",
+  "expected_embedding": "text-embedding-3-small",
+  "global_concurrency": 16,
+  "rpm": 120,
+  "tpm": 360000,
+  "user_budget_limit_usd": null,
+  "operational_spend_guard_usd": 10,
+  "streaming_preserved": true,
+  "purpose": "CLEAN_NATIVE_ONLY"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "draft_not_authorized_for_execution",
+  "decision_dependency": "only reconsider after a new T1 access and structural independence argument is frozen, not by tuning current GMEI",
+  "sample": "exclude Karel, Sean, all 12 current QIDs, 199 prior development QIDs and any other method-inspected QIDs; audit V3 801 against full1000 Clean exposure and shared source documents",
+  "development_confirmation": "freeze disjoint QID/source families before new native outcomes; never tune on Confirmation",
+  "arms": [
+    "Random",
+    "Lexical",
+    "Semantic",
+    "frozen graph-aware candidate only if G2/G3 repaired"
+  ],
+  "materials": "true source, entity identity, relation direction and independent human fact audit; one append per equal candidate pool",
+  "primary": [
+    "new stable substantive answer harm among jointly Clean Graph/Dense semantically correct",
+    "human-adjudicated missing necessary fact@5"
+  ],
+  "secondary": [
+    "Gold ID Complete@5",
+    "PPR and reset change",
+    "paired Graph-Dense contrast",
+    "answer improvement",
+    "cost"
+  ],
+  "statistics": "QID cluster, paired methods, uncertainty intervals; repeated Reader calls not independent N",
+  "budget": "freeze API and compute cap before execution; current run 0 API",
+  "stop": "stop at frozen sample/budget and preserve all failures; no replacement by observed outcomes",
+  "falsification": "no advantage over Semantic or equal Dense harm rejects graph-specific claim",
+  "execution_this_run": false
+}

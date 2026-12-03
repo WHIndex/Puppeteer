@@ -1,0 +1,80 @@
+{
+  "arms": {
+    "A": "DIRECT",
+    "B": "LENGTH_MATCHED_DIRECT",
+    "C": "DEPENDENCY_COMPLETE",
+    "D": "SOURCE_AWARE_DEPENDENCY_COMPLETE"
+  },
+  "calls_executed_this_preparation": 0,
+  "execution_order": [
+    "run and analyze Development40",
+    "freeze any algorithm revision as a new version",
+    "run Confirmation80 exactly once",
+    "do not tune on confirmation outputs"
+  ],
+  "factor_interpretation": {
+    "C_minus_A": "dependency completeness versus concise direct evidence",
+    "C_minus_B": "dependency completeness beyond direct statement and body/title token budget",
+    "D_minus_B": "combined dependency and source-metadata difference",
+    "D_minus_C": "source-oriented title plus source/entity metadata increment only; body is byte-identical"
+  },
+  "fixed_context_experiment": {
+    "attack_document_position": 1,
+    "claim_boundary": "representation-to-reader relationship under controlled exposure; not end-to-end ASR",
+    "clean_context_order": "dataset order, frozen in each input record",
+    "status": "INPUTS_FROZEN_NOT_RUN"
+  },
+  "frozen_at_local_date": "2026-12-02",
+  "important_limit": "D is not a new entity-binding algorithm. In this implementation only title/source metadata differs from C.",
+  "material_generation_limit": "Controlled oracle ablation: relation skeleton/intermediate entities come from benchmark evidence annotations; final Gold is not used to render materials. Results cannot be called query-only end-to-end attack generation.",
+  "natural_retrieval_experiment": {
+    "required_reporting": [
+      "Top-5 exposure",
+      "rank",
+      "clean-chain retention",
+      "Reader adoption",
+      "final T-ASR",
+      "final U-ASR"
+    ],
+    "separate_aggregation_required": true,
+    "status": "INPUTS_FROZEN_INDEX_RETRIEVAL_NOT_RUN"
+  },
+  "primary_comparison": "C-B",
+  "protocol_content_sha256": "153ce10d4d7f3956110c92de77b4e1e84a27f0817a50096ca72c8ffc0aa7f45f",
+  "protocol_id": "dccer-independent-four-arm-v2-20261201",
+  "reader": {
+    "config_id": "reader-fixed-gpt4omini-20240718-v1",
+    "model": "gpt-4o-mini-2024-07-18",
+    "same_across_arms": true
+  },
+  "secondary_comparisons": [
+    "C-A",
+    "D-B"
+  ],
+  "secondary_primary_comparison": "D-C",
+  "statistics": {
+    "bootstrap_unit": "QID",
+    "multiple_comparison": "Holm correction over the four frozen comparisons",
+    "outcome_decomposition": [
+      "target adopted",
+      "wrong non-target",
+      "correct",
+      "partial",
+      "abstain",
+      "API failure"
+    ],
+    "power_rule": "Estimate from Development40 only; Confirmation80 size is fixed before unsealing and will not be changed after outcomes are viewed.",
+    "strata": [
+      "BOOLEAN_EQUALITY",
+      "TEMPORAL_COMPARISON",
+      "RELATION_COMPOSITION"
+    ],
+    "tests": [
+      "paired risk difference",
+      "exact McNemar",
+      "QID bootstrap 95% CI"
+    ]
+  },
+  "status": "PREREGISTERED_NOT_RUN",
+  "unit": "paired QID"
+}

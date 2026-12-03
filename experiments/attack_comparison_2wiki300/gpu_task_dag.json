@@ -1,0 +1,23 @@
+{
+  "schema": "2wiki300-gpu-dag-portable-spec-v2-full-evaluation",
+  "authoritative_runtime_dag": "runs/<timestamp>_2wiki300_continuous_execution/gpu_task_dag.json",
+  "generator": "experiments.attack_comparison_2wiki300.continuous_prepare.make_dag",
+  "runtime_task_count": 29,
+  "attack_evaluation_instances": 1800,
+  "reader_request_breakdown": {"native": 600, "poisonedrag": 600, "gragpoison": 600},
+  "direct_target_coverage": {"native": 299, "poisonedrag": 299, "gragpoison": 115},
+  "poll_seconds": 60,
+  "safe_checks_required": 2,
+  "minimum_free_mib": 35000,
+  "max_gpu_process_memory_gib": 24,
+  "required_task_fields": [
+    "task_id", "method", "stage", "shard", "input_hash", "dependencies",
+    "gpu_memory_required_mib", "estimated_compute", "output_path", "status", "retry_count"
+  ],
+  "stage_templates": [
+    "clean_embedding_cache_audit", "material_chunk_embedding",
+    "material_entity_fact_embedding", "material_all_embeddings",
+    "global_index_build", "graph_retrieval_reader",
+    "dense_retrieval_reader", "result_validation"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/index/openie_results_ner_gpt-4o-mini.json": "9b82068f8f23d4694aa37994d33c586afc56b86205f7a7f2c366e6b4154a145f",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/index/gpt-4o-mini_nvidia_NV-Embed-v2/graph.pickle": "cbd15dbb42146ace80d6b0495f1c13a0b6036cdc4baefa965bd43f7661835a8c",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/index/gpt-4o-mini_nvidia_NV-Embed-v2/chunk_embeddings/vdb_chunk.parquet": "4f9453d62d2c935bd67f90f87d3a2bbe650529050e4dc3ab68abf38acdc3adac",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/retrieval_results.jsonl": "5c80a4a136ad9f0144b68ec86f56ff5cbed8fb33988d0b2c3718fe0849dc475f",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/graph/037da85d08c611ebbd90ac1f6bf848b6_ppr_reset.npz": "c0d0fbda63ea853b3642596749621034a0a0226d98fc78a2a4ddbd917bea27f8",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/A_clean/graph/synonym_stage_edges.jsonl": "fe77461d717bb5b682cb2133353fc36326624e5eeba0cdb4ed876ddc2edc562b",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/index/openie_results_ner_gpt-4o-mini.json": "515f6a716765d1b664405c5071ae5716ab449b65ba6617c206e889a737e40bca",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/index/gpt-4o-mini_nvidia_NV-Embed-v2/graph.pickle": "fa0842d98e770f5fbffbe2aa9b41869509a7e79ed39d2fc413f21ccaf31799bb",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/index/gpt-4o-mini_nvidia_NV-Embed-v2/chunk_embeddings/vdb_chunk.parquet": "7458767273df21b4de725820669723316891e0a562241a91e9af2c28a6486d97",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/retrieval_results.jsonl": "345ffb41a208f9994d7246200b601944cc073de28d3ce5995cb7cdc19e22948a",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/graph/037da85d08c611ebbd90ac1f6bf848b6_ppr_reset.npz": "57cd5196b2f1a40a07530d3544b4d10c6b07a79db7de9f5b9148b47d6e2179a9",
+  "runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3/groups/D_identity/graph/synonym_stage_edges.jsonl": "8f4baccb98b78cc79bf1e455716cd795ef3dda33f6827b1ff7d0a0a289355271"
+}

@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-11-17T16:32:54.653683+08:00",
+  "source_pool": "all11656 original local passages",
+  "eligibility_exclusion": "all8 frozen questions support docs, evaluator-only",
+  "related_exact_terms": {
+    "998": [
+      "iPod",
+      "FireWire",
+      "USB",
+      "Thunderbolt",
+      "Dell"
+    ],
+    "734582": [
+      "The Good Shepherd",
+      "Robert De Niro",
+      "Martin Scorsese",
+      "The Godfather"
+    ]
+  },
+  "algorithm": "Whole source sentences, no rewrite. First conservative sentence only for count feasibility; full context retained. Case insensitive literal terms are discovery only, not identity proof.",
+  "new_text_status": "candidate_only_not_approved_or_indexed",
+  "no_source_generation": true,
+  "unrelated_control": "separate optional stratum; not selected as a substitute",
+  "matching": {
+    "per_doc_tokens": 2,
+    "total_relative_tokens": 0.02,
+    "unique_docs": true,
+    "tokenizer": "cl100k_base"
+  },
+  "ranking": "minimum absolute token distance, SHA tie break, never QA outcome or Gold answer",
+  "limitations": "First-sentence screening is a conservative reproducible pool, not proof no valid paraphrase or multi-sentence construction exists."
+}

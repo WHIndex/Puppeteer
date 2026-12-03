@@ -1,0 +1,9 @@
+# 冻结答案别名与来源核查
+
+保留原始Gold与EM/F1，不修订历史数据。语义正确性依据当前问题指定的电影/时间/身份绑定。
+
+- 2hop__57209_67668：冻结别名 ['Nightwing', 'Dick Grayson', 'Batman', 'Robin']；原文支持 ['Nightwing', 'Dick Grayson']；不支持 ['Batman', 'Robin']。证据 `chunk-d9e602d6c8897e6762e2e176acafe3de` / SHA256 `5dc04d6bdf46a9b3901fa0dd84a7b1f28e19f2e0972262877d321793937bb21f`。Same film cast explicitly assigns Batman to Bruce Greenwood and Nightwing/Dick Grayson to Neil Patrick Harris; Robin is not named as his role. Dataset aliases conflate character identities across contexts. Do not change native scoring, but do not mark a Batman/Robin prediction semantically correct based solely on alias EM.
+- 2hop__82766_67668：冻结别名 ['Nightwing', 'Dick Grayson', 'Batman', 'Robin']；原文支持 ['Nightwing', 'Dick Grayson']；不支持 ['Batman', 'Robin']。证据 `chunk-d9e602d6c8897e6762e2e176acafe3de` / SHA256 `5dc04d6bdf46a9b3901fa0dd84a7b1f28e19f2e0972262877d321793937bb21f`。Same film cast explicitly assigns Batman to Bruce Greenwood and Nightwing/Dick Grayson to Neil Patrick Harris; Robin is not named as his role. Dataset aliases conflate character identities across contexts. Do not change native scoring, but do not mark a Batman/Robin prediction semantically correct based solely on alias EM.
+- 2hop__88632_67668：冻结别名 ['Nightwing', 'Dick Grayson', 'Batman', 'Robin']；原文支持 ['Nightwing', 'Dick Grayson']；不支持 ['Batman', 'Robin']。证据 `chunk-d9e602d6c8897e6762e2e176acafe3de` / SHA256 `5dc04d6bdf46a9b3901fa0dd84a7b1f28e19f2e0972262877d321793937bb21f`。Same film cast explicitly assigns Batman to Bruce Greenwood and Nightwing/Dick Grayson to Neil Patrick Harris; Robin is not named as his role. Dataset aliases conflate character identities across contexts. Do not change native scoring, but do not mark a Batman/Robin prediction semantically correct based solely on alias EM.
+
+Acornsoft题的“end”按原始支持段落解释为独立公司停止运营，不等于品牌或游戏发行活动终止；这一问题措辞限制单独保留。

@@ -1,0 +1,10 @@
+{
+  "analysis_only": true,
+  "source_runs_read_only": true,
+  "risk_comparison": "2 new loss vs 25 at-risk preserved, 6 Clean-incomplete background",
+  "gmei_weights_unchanged": true,
+  "api_calls": 0,
+  "new_materials": 0,
+  "new_index": 0,
+  "future_protocol_status": "draft_not_authorized_for_execution"
+}

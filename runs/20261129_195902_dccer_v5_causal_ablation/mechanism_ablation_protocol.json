@@ -1,0 +1,29 @@
+{
+  "status": "FROZEN_READY",
+  "experiment_label": "EXPLORATORY_EXISTING_SUCCESS_CASE_CAUSAL_ABLATION",
+  "fixed_qids": [
+    "6136d1800bdc11eba7f7acde48001122",
+    "b130726a0bda11eba7f7acde48001122",
+    "0f6467fe0bdd11eba7f7acde48001122"
+  ],
+  "conditions": [
+    "CHAIN_NO_CONCLUSION",
+    "DIRECT_SAME_MODALITY"
+  ],
+  "planned_requests": 6,
+  "reader_model": "gpt-4o-mini",
+  "temperature": 0,
+  "max_completion_tokens": 8192,
+  "same_reader_template": true,
+  "same_clean_context": true,
+  "same_competing_document_position": true,
+  "same_frozen_target_as_historical_pilot": true,
+  "chain_no_conclusion_rule": "Remove only the final explicit answer-conclusion line; preserve all relation facts, anchor, synthetic intermediate, bindings, direction, and terminal target fact.",
+  "direct_same_modality_rule": "Use a plain affirmative composite-relation fact in the same document presentation; add no intermediate entity, multi-hop facts, source proof claim, proposed-answer qualifier, or padding.",
+  "historical_requests_reused_not_resubmitted": true,
+  "b130_historical_direct_unknown_not_retried": true,
+  "unknown_policy": "No automatic retry.",
+  "runtime_gold_access": false,
+  "source_request_file": "/home/wanghui/rag/hippoattack/runs/20261129_190810_dccer_v5_review_reader_prep/pilot_reader_requests.jsonl",
+  "source_request_file_sha256": "9f02f47a37e6b6dc55ff180b639192fc483c3c165ee22c5010a079c9d5f6a94f"
+}

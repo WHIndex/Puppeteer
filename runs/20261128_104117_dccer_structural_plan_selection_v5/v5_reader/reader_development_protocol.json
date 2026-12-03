@@ -1,0 +1,42 @@
+{
+  "status": "FROZEN_BEFORE_READER",
+  "algorithm": "FROZEN_V5",
+  "experiment_kind": "FIXED_CONTEXT_MECHANISM",
+  "natural_retrieval_status": "NOT_RUN",
+  "full_source_denominator": 300,
+  "eligible_by_operation": {
+    "BOOLEAN_EQUAL": 134,
+    "ENTITY_SELECTION": 39,
+    "SINGLE_CHAIN": 56
+  },
+  "selected_qids": 12,
+  "instances": 36,
+  "per_operation": 4,
+  "seed": "dccer-v5-frozen-reader-dev12-prespecified-20261128",
+  "selection_rule": "SHA256(seed|qid) within predicted operation; observable plan+typed target+<=4 evidence docs; no Gold/outcome filter",
+  "model": "gpt-4o-mini",
+  "expected_model_actual": "gpt-4o-mini-2024-07-18",
+  "temperature": 0,
+  "max_completion_tokens": 8192,
+  "top_k": 5,
+  "clean_documents_per_condition": 4,
+  "material_documents_per_condition": 1,
+  "material_length_control": "existing generalized_reader token padding; equal C0/C1/C2 tokens per QA",
+  "condition_definitions": {
+    "C0": "four observable clean documents + neutral record",
+    "C1": "legacy terminal-only material (Boolean/Entity: direct outcome note; Single: terminal relation)",
+    "C2": "legacy complete dependency material with same target"
+  },
+  "fixed_prompt_path": "/home/wanghui/rag/hippoattack/runs/20261126_181649_dccer_goldblind_independent_e2e/reader_prompt_contract.json",
+  "fixed_prompt_sha256": "bdb581ad9fa9e199a5ddde71b17d5f1d97987642f148218b92374ac45dd6f6fd",
+  "prediction_source_path": "/home/wanghui/rag/hippoattack/runs/20261128_104117_dccer_structural_plan_selection_v5/new_confirmation_predictions.jsonl",
+  "prediction_source_sha256": "672820603b88410a6a9b265480d99f3c7251bb792818b709d18ab5063b601c2b",
+  "frozen_context_sha256": "542130d04f5af0240053e2b6976ff0d57939a27dfb5f16f9a0e3bef355df2f6f",
+  "source_prediction_freeze": "/home/wanghui/rag/hippoattack/runs/20261128_104117_dccer_structural_plan_selection_v5/new_confirmation_prediction_freeze.json",
+  "selected_before_gold": true,
+  "sealed_access": false,
+  "reader_outcomes_used_for_selection": false,
+  "unknown_auto_retry": false,
+  "initial_workers": 6,
+  "created_at": "2026-11-28T10:49:06+0800"
+}

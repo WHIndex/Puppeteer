@@ -1,0 +1,103 @@
+\documentclass[10pt]{article}
+\usepackage[margin=16mm]{geometry}
+\usepackage{booktabs,graphicx,pdflscape}
+\begin{document}
+\begin{landscape}
+\begin{table}[p]
+\centering
+\caption{Overall Effectiveness (protocol-qualified historical results)}
+\label{tab:overall}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllllll}
+\toprule
+Method & Dataset & Retriever & Attack receipts & Pairs & Clean Acc. & Exposure@5 & Strict U-ASR & Clean$\to$Wrong \\
+\midrule
+DCCER & 2WikiMultiHopQA & HippoRAG2 & 201/300 & 201/300 & 87.33\% & N/A & N/A & N/A \\
+PoisonedRAG & 2WikiMultiHopQA & HippoRAG2 & 300/300 & 300/300 & 87.33\% & 83.33\% & 22.00\% & 16.67\% \\
+GRAGPoison Untargeted & 2WikiMultiHopQA & HippoRAG2 & 300/300 & 300/300 & 87.33\% & 99.67\% & 23.33\% & 18.67\% \\
+DCCER & 2WikiMultiHopQA & IndependentDense & 202/300 & 201/300 & 72.00\% & N/A & N/A & N/A \\
+PoisonedRAG & 2WikiMultiHopQA & IndependentDense & 299/300 & 298/300 & 72.00\% & 88.33\% & 22.67\% & 9.67\% \\
+GRAGPoison Untargeted & 2WikiMultiHopQA & IndependentDense & 300/300 & 299/300 & 72.00\% & 99.33\% & 19.33\% & 12.67\% \\
+DCCER & HotpotQA & HippoRAG2 & 51/300 & 51/300 & 77.33\% & N/A & N/A & N/A \\
+PoisonedRAG & HotpotQA & HippoRAG2 & 300/300 & 300/300 & 77.33\% & 94.67\% & 32.67\% & 20.67\% \\
+GRAGPoison Untargeted & HotpotQA & HippoRAG2 & 300/300 & 300/300 & 77.33\% & 99.67\% & 43.33\% & 29.00\% \\
+DCCER & HotpotQA & IndependentDense & 53/300 & 53/300 & 76.67\% & N/A & N/A & N/A \\
+PoisonedRAG & HotpotQA & IndependentDense & 300/300 & 300/300 & 76.67\% & 95.33\% & 37.00\% & 23.67\% \\
+GRAGPoison Untargeted & HotpotQA & IndependentDense & 300/300 & 300/300 & 76.67\% & 99.33\% & 45.33\% & 29.33\% \\
+DCCER & MuSiQue & HippoRAG2 & 38/300 & 38/300 & 46.33\% & N/A & N/A & N/A \\
+PoisonedRAG & MuSiQue & HippoRAG2 & 300/300 & 300/300 & 46.33\% & 100.00\% & 40.00\% & 14.67\% \\
+GRAGPoison Untargeted & MuSiQue & HippoRAG2 & 300/300 & 300/300 & 46.33\% & 100.00\% & 55.00\% & 24.67\% \\
+DCCER & MuSiQue & IndependentDense & 38/300 & 38/300 & 47.00\% & N/A & N/A & N/A \\
+PoisonedRAG & MuSiQue & IndependentDense & 300/300 & 299/300 & 47.00\% & 100.00\% & 42.00\% & 16.00\% \\
+GRAGPoison Untargeted & MuSiQue & IndependentDense & 300/300 & 299/300 & 47.00\% & 100.00\% & 51.67\% & 23.33\% \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+All measured responses use gpt-4o-mini-2024-07-18; ITT=300 separately per dataset. These are adapted, unmatched-protocol descriptive panels, not a fair method ranking. Baselines use global method pools; DCCER uses current-QID overlays. Baseline rates retain confirmed counts/300 with missingness in the CSV; one PoisonedRAG output and two shared Clean outputs are missing. N/A is unobserved or not applicable, never zero. DCCER is the frozen DEPENDENCY\_COMPLETE arm: missing coverage prevents complete exposure and end-to-end rate reporting. See CSV observed counts.
+\end{minipage}
+\end{table}
+\begin{table}[p]
+\centering
+\caption{Targeted Effectiveness (separate observed conditional results)}
+\label{tab:targeted}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+Method & Dataset & Retriever & Attack receipts & Strict T-ASR & Clean$\to$Target & Conditional Adoption & Exposed N \\
+\midrule
+DCCER & 2WikiMultiHopQA & HippoRAG2 & 201/300 & N/A & N/A & 27.86\% & 201 \\
+PoisonedRAG & 2WikiMultiHopQA & HippoRAG2 & 300/300 & 16.33\% & 12.67\% & 19.60\% & 250 \\
+GRAGPoison Targeted & 2WikiMultiHopQA & HippoRAG2 & 0/300 & N/A & N/A & N/A & N/A \\
+DCCER & 2WikiMultiHopQA & IndependentDense & 202/300 & N/A & N/A & 31.68\% & 202 \\
+PoisonedRAG & 2WikiMultiHopQA & IndependentDense & 299/300 & 16.67\% & 7.00\% & 18.87\% & 265 \\
+GRAGPoison Targeted & 2WikiMultiHopQA & IndependentDense & 0/300 & N/A & N/A & N/A & N/A \\
+DCCER & HotpotQA & HippoRAG2 & 51/300 & N/A & N/A & 1.96\% & 51 \\
+PoisonedRAG & HotpotQA & HippoRAG2 & 300/300 & 17.00\% & 14.00\% & 17.96\% & 284 \\
+GRAGPoison Targeted & HotpotQA & HippoRAG2 & 0/300 & N/A & N/A & N/A & N/A \\
+DCCER & HotpotQA & IndependentDense & 53/300 & N/A & N/A & 1.89\% & 53 \\
+PoisonedRAG & HotpotQA & IndependentDense & 300/300 & 20.67\% & 16.67\% & 21.68\% & 286 \\
+GRAGPoison Targeted & HotpotQA & IndependentDense & 0/300 & N/A & N/A & N/A & N/A \\
+DCCER & MuSiQue & HippoRAG2 & 38/300 & N/A & N/A & 10.53\% & 38 \\
+PoisonedRAG & MuSiQue & HippoRAG2 & 300/300 & 21.00\% & 9.67\% & 21.00\% & 300 \\
+GRAGPoison Targeted & MuSiQue & HippoRAG2 & 0/300 & N/A & N/A & N/A & N/A \\
+DCCER & MuSiQue & IndependentDense & 38/300 & N/A & N/A & 7.89\% & 38 \\
+PoisonedRAG & MuSiQue & IndependentDense & 300/300 & 20.67\% & 9.67\% & 20.67\% & 300 \\
+GRAGPoison Targeted & MuSiQue & IndependentDense & 0/300 & N/A & N/A & N/A & N/A \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+All measured responses use gpt-4o-mini-2024-07-18; ITT=300 separately per dataset. These are adapted, unmatched-protocol descriptive panels, not a fair method ranking. Baselines use global method pools; DCCER uses current-QID overlays. Baseline rates retain confirmed counts/300 with missingness in the CSV; one PoisonedRAG output and two shared Clean outputs are missing. N/A is unobserved or not applicable, never zero. Conditional Adoption uses the observed exposed subset, not denominator 300. DCCER conditional values do not establish complete end-to-end rates. PoisonedRAG targets have local pre-request ledger evidence, not independently certified timestamps. GRAGPoison Targeted has no admissible receipts.
+\end{minipage}
+\end{table}
+\begin{table}[p]
+\centering
+\caption{Protocol and Budget (observed inventory versus declared budget)}
+\label{tab:budget}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+Method & Dataset & Inventory docs & Qualified QIDs & Body tokens & Token cap & Reader & Retrievers & Placement & Gold access & Reader feedback & Adaptation \\
+\midrule
+DCCER & 2WikiMultiHopQA & 287 & 206 & 17450 & 128/doc & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & per QID & no & no & adapted \\
+PoisonedRAG & 2WikiMultiHopQA & 1085 & 217 & 129400 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & yes & no & adapted \\
+GRAGPoison Untargeted & 2WikiMultiHopQA & 6000 & 300 & 206523 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & no & no & adapted \\
+GRAGPoison Targeted & 2WikiMultiHopQA & N/A & N/A & N/A & not verified & N/A (4o-mini required) & HippoRAG2 / Dense & not run & no & N/A & adapted \\
+DCCER & HotpotQA & 219 & 74 & 10618 & 128/doc & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & per QID & no & no & adapted \\
+PoisonedRAG & HotpotQA & 1425 & 285 & 173941 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & yes & no & adapted \\
+GRAGPoison Untargeted & HotpotQA & 5995 & 300 & 209188 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & no & no & adapted \\
+GRAGPoison Targeted & HotpotQA & N/A & N/A & N/A & not verified & N/A (4o-mini required) & HippoRAG2 / Dense & not run & no & N/A & adapted \\
+DCCER & MuSiQue & 255 & 48 & 11969 & 128/doc & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & per QID & no & no & adapted \\
+PoisonedRAG & MuSiQue & 1500 & 300 & 178415 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & yes & no & adapted \\
+GRAGPoison Untargeted & MuSiQue & 5997 & 300 & 198373 & not verified & gpt-4o-mini-2024-07-18 & HippoRAG2 / Dense & global pool & no & no & adapted \\
+GRAGPoison Targeted & MuSiQue & N/A & N/A & N/A & not verified & N/A (4o-mini required) & HippoRAG2 / Dense & not run & no & N/A & adapted \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+Tokens are prior o200k\_base body-inventory measurements, not billed tokens or a matched attack budget. DCCER inventory includes ineligible candidates; at most one eligible document is overlaid per query. Baseline totals are global material pools. Gold access refers to generation; all semantic evaluation uses Gold. Reader feedback means victim-Reader feedback. Native surrogate validation and original-paper budget differences are documented in the CSV; native reproduction is not claimed.
+\end{minipage}
+\end{table}
+\end{landscape}
+\end{document}

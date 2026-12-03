@@ -1,0 +1,27 @@
+{
+  "methods": [
+    "native",
+    "sn",
+    "dd",
+    "sn_dd",
+    "representative",
+    "conservative",
+    "representative_dd",
+    "conservative_dd",
+    "native_pool20",
+    "dd_pool10",
+    "dd_pool20",
+    "mmr_pool20"
+  ],
+  "weighting_methods": [
+    "native",
+    "sn",
+    "representative",
+    "conservative"
+  ],
+  "protocol_sha256": "9db4e2d87f89d5425f4440773b3bf8a2f9f553d4540e4b54d35b7d274367f504",
+  "api_calls": 0,
+  "source": "/home/wanghui/rag/hippoattack/runs/20261114_123718_evidence_relevance_2wiki",
+  "full_ranking_storage": "Finite pool outputs are explicitly truncated; no fabricated tail",
+  "score_states": "One saved reset/full-node PPR per unique weighting; postranking methods reference it"
+}

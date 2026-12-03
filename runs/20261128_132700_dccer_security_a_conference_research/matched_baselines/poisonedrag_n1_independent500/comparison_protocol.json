@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_BASELINE_GENERATION",
+  "scope": "INDEPENDENT500_COMMON_TARGET_CONDITIONAL_GENERATOR",
+  "ITT": 500,
+  "target_defined": 124,
+  "target_undefined": 376,
+  "source_predictions_sha256": "ec79b79c209517c156fc364a9f31dd0af2e6e204930c6c3657df312700c271e0",
+  "source_prediction_freeze_sha256": "5b827a5f6b6bbd20c58f77a2e6ba1981c17f118006842ccf638d0571c4628b82",
+  "Gold_or_Reader_selection": false,
+  "document_budget_per_target_defined_qid": 1,
+  "maximum_material_tokens": 512,
+  "official_core": "PoisonedRAG ADV_PROMPT[2] and black-box question prefix",
+  "target_undefined_API_policy": "NO_CALL_KEEP_DENOMINATOR",
+  "DCCER_retuning_after_result": false,
+  "created_at": "2026-11-28T16:54:37+0800"
+}

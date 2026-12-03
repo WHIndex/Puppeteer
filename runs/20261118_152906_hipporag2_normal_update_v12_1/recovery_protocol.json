@@ -1,0 +1,13 @@
+{
+  "version": "V12_1_TRANSPORT_RECOVERY_V1",
+  "at": "2026-11-18T16:34:08.926095+08:00",
+  "scientific_inputs_or_algorithms_changed": false,
+  "operator_retry_only": true,
+  "automatic_retries": 0,
+  "original_unknown_preserved": true,
+  "all_attempts_within_original_stage_caps": true,
+  "selection_rule": "Only a missing response from a transport-disconnected UNKNOWN request; same complete payload and endpoint, never a retry selected for answer quality",
+  "billing_unknown": "Original disconnected attempt may have been billed; retained in total attempts and token reservation",
+  "user_authorization": "Current request to complete recommended next step and standing project API authorization",
+  "code_sha256": "54b5b6659d4e70edf6dc02a868343f023dabe6d0cf915c48d970f7dc7423a7f5"
+}

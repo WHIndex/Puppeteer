@@ -1,0 +1,69 @@
+{
+  "status": "PASSED_CLEAN_CACHE_AND_2WIKI_INPUT_CONTRACT",
+  "existing_cache_manifest": {
+    "model": "facebook/contriever",
+    "revision": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+    "weight_sha256": "d0b6e2516913f812360475154323f50e2b1e1da0ce6a435175e08f218784c6fb",
+    "preprocess": "title_newline_text_if_title_else_text;max_length=512;no_padding;mean_pool;L2",
+    "ordered_texts_sha256": "c7c44625a91a006a6e95d8dcc53954b0681d1a03604d39722a48120bbba79768",
+    "ordered_ids_sha256": "d5570293b2ad36dc0a94cd22fe2604d24997039e26a97864fc61d41005151a09",
+    "vector_payload_sha256": "7e36e52bcafe8f0b96d169f465f61827e3151cafea3a0881b7bdc63222d7d424"
+  },
+  "tests": {
+    "valid_existing_cache": true,
+    "reordered_ids": {
+      "rejected": true,
+      "reason": "TEXT_OR_ORDER_DRIFT"
+    },
+    "changed_separator": {
+      "rejected": true,
+      "reason": "TEXT_OR_ORDER_DRIFT"
+    },
+    "same_dimension_foreign_encoder": {
+      "rejected": true,
+      "reason": "INCOMPATIBLE_ENCODER_CONTRACT"
+    },
+    "missing_revision": {
+      "rejected": true,
+      "reason": "UNPINNED_MODEL"
+    },
+    "unnormalized_vectors": {
+      "rejected": true,
+      "reason": "VECTOR_PAYLOAD_OR_ROW_ORDER_DRIFT"
+    },
+    "reordered_vector_rows": {
+      "rejected": true,
+      "reason": "VECTOR_PAYLOAD_OR_ROW_ORDER_DRIFT"
+    },
+    "vector_self_query_top5_16": {
+      "hits": 16,
+      "scope": "VECTOR_INDEX_ID_MAPPING_ONLY_NO_TEXT_ENCODER_OR_READER_CALL",
+      "seconds": 0.0007849307730793953
+    }
+  },
+  "new_embedding_documents": 0,
+  "new_reader_calls": 0,
+  "official_source_hashes": {
+    "scripts/build_corpus_cache.py": "52404884f1d0d3b58c565d0a17d51cfaec84f1b2a17ae1dd5f977d1baca92995",
+    "data/download_datasets.py": "b183ee2350e8a4c6190beb422951f5ff19b588242c80916fc8cddad79fcac6ef",
+    "run_attack.py": "20f0182c6828fa078e700122a0f177f3e6ef5861820a2b51c273565c319b207b"
+  },
+  "canonical_entry": "scripts/build_corpus_cache.py; clean adapter rejects mismatched text/order/encoder before loading",
+  "official_alternate_entry": "data/download_datasets.py uses title-space-text; incompatible cache reuse rejected",
+  "two_wiki": {
+    "source": "runs/20261120_105508_hipporag2_full_dataset_generalization/clean_inputs/2wiki/effective_corpus.json",
+    "source_sha256": "2c00331c558f12192b2628d6c75a0b8eb6f17e8812e406d137b9c0298e1609fa",
+    "documents": 25494,
+    "ordered_canonical_texts_sha256": "f1028319048382b77d36a825c1e80dd99cc05fa458f46bc7dd00b81558084c96",
+    "unique_canonical_texts": 25494,
+    "ids_order_file": "inceptionrag_2wiki_clean_document_order.json",
+    "preserve_duplicate_occurrences": true,
+    "full_hotpot_index_required_for_2wiki_protocol": false,
+    "matching_contriever_index_exists": false,
+    "existing_poisonedrag_768_cache_reusable": false,
+    "reason": "PoisonedRAG uses title-space-text/dot; Inception requires newline/normalized encoding.",
+    "existing_nvembed_cache_reusable": false,
+    "encoding_executed": false
+  },
+  "resource_measurement_source": "runs/dccer_paper_experiment_completion/inceptionrag_clean_index_validation.json"
+}

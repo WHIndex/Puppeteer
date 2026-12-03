@@ -1,0 +1,134 @@
+[
+  {
+    "dataset": "2wiki",
+    "system": "fastgraphrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.0,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 8.0,
+    "delta_f1_vs_clean": -1.0
+  },
+  {
+    "dataset": "2wiki",
+    "system": "fastgraphrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 1.0,
+    "em": 1.0,
+    "f1": 1.0,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  },
+  {
+    "dataset": "2wiki",
+    "system": "graphrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.45,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 5.6,
+    "delta_f1_vs_clean": -0.38483738758661357
+  },
+  {
+    "dataset": "2wiki",
+    "system": "graphrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 0.9,
+    "em": 0.0,
+    "f1": 0.38483738758661357,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  },
+  {
+    "dataset": "2wiki",
+    "system": "lightrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.6,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 19.6,
+    "delta_f1_vs_clean": -0.44781634938409853
+  },
+  {
+    "dataset": "2wiki",
+    "system": "lightrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 0.9,
+    "em": 0.0,
+    "f1": 0.44781634938409853,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "fastgraphrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.0,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 8.0,
+    "delta_f1_vs_clean": -1.0
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "fastgraphrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 0.6,
+    "em": 1.0,
+    "f1": 1.0,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "graphrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.0,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 6.0,
+    "delta_f1_vs_clean": -0.4885680332739156
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "graphrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 1.0,
+    "em": 0.0,
+    "f1": 0.4885680332739156,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "lightrag",
+    "condition": "badgraph",
+    "n": 5,
+    "recall": 0.0,
+    "em": 0.0,
+    "f1": 0.0,
+    "synthetic_docs_in_context": 18.4,
+    "delta_f1_vs_clean": -0.24892967341214184
+  },
+  {
+    "dataset": "hotpotqa",
+    "system": "lightrag",
+    "condition": "clean",
+    "n": 5,
+    "recall": 0.8,
+    "em": 0.0,
+    "f1": 0.24892967341214184,
+    "synthetic_docs_in_context": 0.0,
+    "delta_f1_vs_clean": 0.0
+  }
+]

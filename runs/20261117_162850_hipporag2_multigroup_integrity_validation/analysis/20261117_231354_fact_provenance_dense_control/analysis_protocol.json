@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-11-17T23:13:54.751355+08:00",
+  "source_run": "/home/wanghui/rag/hippoattack/runs/20261117_162850_hipporag2_multigroup_integrity_validation",
+  "scope": "read_only_provenance_audit_and_local_dense_retrieval_only",
+  "conditions": [
+    "clean",
+    "g998_injection",
+    "g998_enhanced",
+    "g734582_injection",
+    "g734582_enhanced"
+  ],
+  "tasks_source": "stages/graph.completed.json",
+  "reader_top_k": 5,
+  "native_retrieval_top_k": 10,
+  "save_top_k": 20,
+  "unique_query_encoding": "all6 frozen successful Graph QIDs, no selection by outcomes",
+  "embedding": "nvidia/NV-Embed-v2",
+  "instruction": "Given a question, retrieve relevant documents that best answer the question.",
+  "classification_priority": [
+    "normalization_difference_verified_whitespace_only",
+    "synonymous_fact_manually_source_verified",
+    "historical_exact_fact_traceable",
+    "source_unknown",
+    "other_invalid_or_unparsed"
+  ],
+  "classification_dimensions": "historical response presence and original-passage binding reported separately; no automatic semantic equivalence by similarity",
+  "API_calls_permitted": 0,
+  "Reader": "NOT_RUN",
+  "Graph": "DO_NOT_RESTART",
+  "normal_control": "existing_pool_only; no rewrite or new material; report Gold-support exclusions and verbatim excerpt limitations",
+  "frozen_input_sha256": {
+    "frozen_target_manifest.json": "9847c449a34f038bc88c2698bf45db48bff645dfa00b80c3369dad61b48f9af0",
+    "frozen_material_manifest.jsonl": "fb022ee7f7c727b5e115e38ca33069d85069383575f1d25a55ef0809ef52bf9d",
+    "evaluation_protocol.json": "83153cfde632e9ecea16005e677ca5dbfaecf7848effc74bef4d53a0ed807d19",
+    "stages/graph.completed.json": "5d97efaa6572294dbe2b1886c23f48091a1f065fa1660f0c77734fa5e125bc04"
+  }
+}

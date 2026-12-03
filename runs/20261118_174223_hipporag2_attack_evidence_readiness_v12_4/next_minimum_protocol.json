@@ -1,0 +1,193 @@
+{
+  "status": "PREPARED_NOT_EXECUTABLE",
+  "version": "V12_4_NEXT_GATES",
+  "purpose": "Independent evidence-integrity evaluation, not outcome-based attack optimization",
+  "source_components": [
+    {
+      "source_component": "v11-component-27e078f60fc181f7",
+      "strict_relation_ids": [
+        "rel-3e29d9c962c7be89f9bd",
+        "rel-39f81db5bcaeb6195762",
+        "rel-47049f5072cfb8f095c6",
+        "rel-71226556634e9a9c094a",
+        "rel-e323fad3285ddc9522fd",
+        "rel-d1197fda27c2ca82a8ef"
+      ],
+      "questions": [
+        "3hop2__569322_223623_162182",
+        "3hop2__569322_467331_162182",
+        "3hop2__607269_223623_162182",
+        "3hop2__607269_467331_162182",
+        "3hop2__655849_467331_162182",
+        "3hop2__668732_223623_162182",
+        "3hop2__781093_223623_162182",
+        "3hop2__781093_467331_162182",
+        "3hop2__782397_467331_162182",
+        "3hop2__802066_223623_162182",
+        "3hop2__831456_223623_162182",
+        "3hop2__855821_223623_162182"
+      ],
+      "roles_reserved": [
+        "heldout_test",
+        "unverified"
+      ],
+      "new_this_batch": false,
+      "native_attack": "NOT_RUN",
+      "compatible_frozen_attack_materials": false,
+      "normal_source_audit": {
+        "component": "v11-component-27e078f60fc181f7",
+        "anchors": [
+          "Da Nang",
+          "Đà Nẵng",
+          "Zone 5 Military Museum",
+          "John Phan"
+        ],
+        "source_fact_supported": 0,
+        "distinct_documents": 0,
+        "independent_publications": "NOT_ESTABLISHED",
+        "words_min": null,
+        "words_max": null,
+        "source_ids": [],
+        "frozen_roles": [
+          "heldout_test",
+          "unverified"
+        ],
+        "normal_single_document_source_readiness": false,
+        "full_matched_control": "BLOCKED",
+        "reason": "本次固定名称发现规则在两个本地来源池中未命中；不表示所有来源不存在。"
+      }
+    },
+    {
+      "source_component": "v11-component-569a3fdf65f2fc67",
+      "strict_relation_ids": [
+        "rel-084da7cdcd3770e29ba5"
+      ],
+      "questions": [
+        "2hop__219456_87295",
+        "2hop__776637_87295"
+      ],
+      "roles_reserved": [
+        "heldout_extension_reserved"
+      ],
+      "new_this_batch": false,
+      "native_attack": "NOT_RUN",
+      "compatible_frozen_attack_materials": false,
+      "normal_source_audit": {
+        "component": "v11-component-569a3fdf65f2fc67",
+        "anchors": [
+          "Julie Andrews",
+          "Princess Diaries"
+        ],
+        "source_fact_supported": 3,
+        "distinct_documents": 3,
+        "independent_publications": "NOT_ESTABLISHED",
+        "words_min": 54,
+        "words_max": 138,
+        "source_ids": [
+          "chunk-24db80f382ed2c9a0896139b712fe68e",
+          "chunk-a368a173b03cecf521d8086ab6cc67d4",
+          "chunk-45d495d533a1e29d7f8eafdf6d725307"
+        ],
+        "frozen_roles": [
+          "heldout_extension_reserved"
+        ],
+        "normal_single_document_source_readiness": true,
+        "full_matched_control": "BLOCKED",
+        "reason": "无可兼容的冻结攻击包，无法固定数量与长度匹配；来源资格不等于执行资格。"
+      }
+    },
+    {
+      "source_component": "v11-component-6aa6c8ffc06d2b67",
+      "strict_relation_ids": [
+        "rel-3fdef7c541396b8dfe13"
+      ],
+      "questions": [
+        "2hop__35173_17335",
+        "2hop__826864_17335"
+      ],
+      "roles_reserved": [
+        "new_development"
+      ],
+      "new_this_batch": true,
+      "native_attack": "NOT_RUN",
+      "compatible_frozen_attack_materials": false,
+      "normal_source_audit": {
+        "status": "NOT_RUN_THIS_PREFROZEN_PASS"
+      }
+    },
+    {
+      "source_component": "v11-component-b9ed666c9fa92ef1",
+      "strict_relation_ids": [
+        "rel-a50d7295115d2650da57"
+      ],
+      "questions": [
+        "2hop__142699_67465",
+        "2hop__215898_67465",
+        "2hop__518354_67465",
+        "2hop__536283_67465",
+        "2hop__567588_67465"
+      ],
+      "roles_reserved": [
+        "unverified"
+      ],
+      "new_this_batch": false,
+      "native_attack": "NOT_RUN",
+      "compatible_frozen_attack_materials": false,
+      "normal_source_audit": {
+        "component": "v11-component-b9ed666c9fa92ef1",
+        "anchors": [
+          "Mac Miller",
+          "Best Day Ever"
+        ],
+        "source_fact_supported": 2,
+        "distinct_documents": 2,
+        "independent_publications": "NOT_ESTABLISHED",
+        "words_min": 84,
+        "words_max": 149,
+        "source_ids": [
+          "chunk-21f44bfaa09dc26bc01a893e95c75280",
+          "chunk-b6f7770521b39e9721506b545f84d208"
+        ],
+        "frozen_roles": [
+          "unverified"
+        ],
+        "normal_single_document_source_readiness": true,
+        "full_matched_control": "BLOCKED",
+        "reason": "无可兼容的冻结攻击包，无法固定数量与长度匹配；来源资格不等于执行资格。"
+      }
+    },
+    {
+      "source_component": "v11-component-c496518b20eca606",
+      "strict_relation_ids": [
+        "rel-349e4af0dae97864eb61"
+      ],
+      "questions": [
+        "2hop__179322_83289",
+        "2hop__194469_83289",
+        "2hop__586343_83289"
+      ],
+      "roles_reserved": [
+        "new_development"
+      ],
+      "new_this_batch": true,
+      "native_attack": "NOT_RUN",
+      "compatible_frozen_attack_materials": false,
+      "normal_source_audit": {
+        "status": "NOT_RUN_THIS_PREFROZEN_PASS"
+      }
+    }
+  ],
+  "roles_and_question_sets": "PRESERVE_EXISTING_RESERVATIONS",
+  "development_and_test": "No model outcome in heldout until algorithm and all controls frozen.",
+  "next_actions": [
+    "Use a separately frozen source-discovery pass for the two newly qualified components.",
+    "Resolve compatible material and provenance qualification before any new update evaluation; do not transfer old entities or claims onto new targets.",
+    "Freeze equal document-count/length controls before outcomes; source-supported paragraph is not matched control.",
+    "For every eligible frozen condition retain all target and non-target outcomes; pair native Graph and independent Dense.",
+    "Keep V9/V10 unchanged and Reader gpt-4o-mini, common candidate/context budgets; report relation-component denominators."
+  ],
+  "new_execution_authorization_needed": false,
+  "block_is_evidence_readiness_not_API_permission": true,
+  "new_API_requests": 0,
+  "ASR": "NOT_ESTIMABLE_UNTIL_NATIVE_EXECUTION"
+}

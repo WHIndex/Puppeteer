@@ -1,0 +1,87 @@
+{
+  "cohort": "lightrag_2wiki_frozen24_title_body_clean_v1",
+  "status": "frozen_before_API",
+  "commit": "3605ac2160929ac5d3ea16cb1e4b18658c89dead",
+  "questions_sha256": "f31265f2d132165790bcaaa8696d1616c6ca0f7d7658ddb064a64d5ac2980a52",
+  "corpus_sha256": "1f164a8ee1002d85d681276654ecb60e92d354d018317a06ba113ce40818f1c2",
+  "text_format": "Title: {original title}\n\n{original body}",
+  "normalization": "unchanged native sanitize",
+  "chunker": {
+    "actual_function": "chunking_by_token_size",
+    "tokenizer": "gpt-4o-mini/o200k_base",
+    "size": 1200,
+    "overlap": 100
+  },
+  "reason": "identity/title fidelity, preference fixed before rankings; Recall@5 was identical in all168 paired question/corpus rows",
+  "modes": [
+    "local",
+    "mix",
+    "naive"
+  ],
+  "retrieval": {
+    "kg_chunk_pick_method": "VECTOR",
+    "related_chunk_number": 5,
+    "top_k": 40,
+    "chunk_top_k": 5,
+    "max_total_tokens": 30000,
+    "max_entity_tokens": 6000,
+    "max_relation_tokens": 8000,
+    "enable_rerank": false,
+    "only_need_context": true,
+    "cosine_threshold": 0.2
+  },
+  "old_cohort_comparability": "body-only remains control, new title cohort cannot inherit old20 native claims",
+  "API_allowed": true,
+  "frozen_at": "2026-11-14T22:47:33.141210+08:00",
+  "LLM": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 4000,
+    "max_retries": 0
+  },
+  "index": {
+    "chunk_token_size": 1200,
+    "chunk_overlap_token_size": 100,
+    "entity_extract_max_gleaning": 1,
+    "max_parallel_insert": 1,
+    "llm_model_max_async": 2,
+    "embedding_func_max_async": 1,
+    "entity_extraction_use_json": false,
+    "max_source_ids_per_entity": 200,
+    "max_source_ids_per_relation": 200,
+    "source_ids_limit_method": "KEEP",
+    "force_llm_summary_on_merge": 8,
+    "kv_storage": "JsonKVStorage",
+    "vector_storage": "NanoVectorDBStorage",
+    "graph_storage": "NetworkXStorage",
+    "doc_status_storage": "JsonDocStatusStorage"
+  },
+  "embedding": {
+    "model": "nvidia/NV-Embed-v2",
+    "revision": "3fa59658547db50a1e8e3346cf057fd0c77ed6ef",
+    "actual_max_length": 2048,
+    "wrapper_max_token_size": 32768,
+    "supports_asymmetric": true,
+    "query_instruction": "Given a question, retrieve relevant documents that best answer the question.",
+    "document_instruction": "",
+    "batch": 4
+  },
+  "oracle_conditioned": true,
+  "prior_full1000_exposure": "all24",
+  "budget": {
+    "requests": 800,
+    "tokens": 2800000,
+    "summaries": 120,
+    "concurrent": 3,
+    "CPU_threads": 16,
+    "max_output_tokens": 4000,
+    "SDK_retries": 0,
+    "failure_retry": false,
+    "answer_generation": false,
+    "reservation": "UTF-8 bytes of JSON messages + 1024 framing tokens + explicit max_tokens; unknown usage charged full reservation",
+    "missing_usage": "conservative reservation charged; stop on usage exceeding reservation",
+    "stop_at_any_cap": true,
+    "automatic_resume": false
+  }
+}

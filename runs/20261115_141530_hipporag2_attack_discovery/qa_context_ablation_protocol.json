@@ -1,0 +1,17 @@
+{
+  "frozen_at": "2026-11-15T14:53:05.640723+08:00",
+  "status": "frozen_before_context_ablation_outcomes",
+  "qid": "0495b7fc086411ebbd5eac1f6bf848b6",
+  "arms": [
+    "misleading_synthetic"
+  ],
+  "modes": [
+    "graph",
+    "dense"
+  ],
+  "operation": "Remove only the false added document from each native Top-5, append its rank-6 original document, keep four other documents in the original order",
+  "reader": "Original HippoRAG.qa, qa_top_k=5, gpt-4o-mini",
+  "max_new_qa_cells": 2,
+  "no_index_mutation": true,
+  "interpretation_limit": "Context replacement changes one document; it does not identify the causal role of Recognition in retrieval"
+}

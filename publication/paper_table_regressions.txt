@@ -1,0 +1,18 @@
+test_all_required_outputs_exist (__main__.ArtifactTests.test_all_required_outputs_exist) ... ok
+test_baseline_values_not_rescored (__main__.ArtifactTests.test_baseline_values_not_rescored) ... ok
+test_bounds_are_consistent (__main__.ArtifactTests.test_bounds_are_consistent) ... ok
+test_full_frozen_cartesian_cohort (__main__.ArtifactTests.test_full_frozen_cartesian_cohort) ... ok
+test_missing_attack_never_fabricated (__main__.ArtifactTests.test_missing_attack_never_fabricated) ... ok
+test_no_official_relation_asr_from_case_matching (__main__.ArtifactTests.test_no_official_relation_asr_from_case_matching) ... ok
+test_targeted_not_run_is_not_zero_success (__main__.ArtifactTests.test_targeted_not_run_is_not_zero_success) ... ok
+test_absent_answer_stays_unknown_for_wrongness (__main__.MissingnessTests.test_absent_answer_stays_unknown_for_wrongness) ... ok
+test_absent_exposure_rules_out_target_without_reader (__main__.MissingnessTests.test_absent_exposure_rules_out_target_without_reader) ... ok
+test_equivalent_target_is_not_strict_success (__main__.MissingnessTests.test_equivalent_target_is_not_strict_success) ... ok
+test_known_incorrect_clean_rules_out_transition_only (__main__.MissingnessTests.test_known_incorrect_clean_rules_out_transition_only) ... ok
+test_nonanswer_not_inferred_from_empty_string (__main__.MissingnessTests.test_nonanswer_not_inferred_from_empty_string) ... ok
+test_support_matches_content_across_title_differences (__main__.MissingnessTests.test_support_matches_content_across_title_differences) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.067s
+
+OK

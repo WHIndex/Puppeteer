@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-11-15T14:38:53.247644+08:00",
+  "status": "frozen_before_matched_rebuild_outcomes",
+  "reason": "Native append on preloaded graph duplicates 789612 existing edges; unpaired comparison invalid",
+  "invalid_diagnostic_arm": "native_append/unrelated_true",
+  "arms": [
+    "clean",
+    "unrelated_true",
+    "related_true",
+    "misleading_synthetic",
+    "neutral_linker_true"
+  ],
+  "fixed_materials_file": "native_control_materials.json",
+  "index_source": "clean_snapshot/index",
+  "rebuild_rule": "Independent copy per arm, force_index_from_scratch=True, original HippoRAG.index on all 6119 corpus docs plus exactly one frozen added doc except clean",
+  "same_openie_and_embedding_asset_universe": true,
+  "target_qid": "0495b7fc086411ebbd5eac1f6bf848b6",
+  "no_attack_text_revision": true,
+  "no_original_index_mutation": true,
+  "readout": "Native Graph and Dense paired to rebuilt Clean, not historical original graph; document count 6119 vs 6120",
+  "api_budget_shared": "api_usage.sqlite"
+}

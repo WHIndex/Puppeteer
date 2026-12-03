@@ -1,0 +1,31 @@
+{
+  "status": "future_only_not_run",
+  "stage_1_text_fact_qualification": {
+    "before_api": true,
+    "requires": [
+      "source hash",
+      "entity identity",
+      "relation direction",
+      "time scope",
+      "question role",
+      "independent human review or explicit pending exclusion"
+    ],
+    "failure_action": "exclude before cohort freeze and record reason"
+  },
+  "stage_2_native_engineering_feasibility": {
+    "after_authorized_openie": true,
+    "record": [
+      "entities",
+      "triples",
+      "index status",
+      "graph node/edge change",
+      "retrieval readiness"
+    ],
+    "empty_ner_nonempty_triples": "do not assume failure; test native index/retrieval in separate preflight and predeclare gate",
+    "not_observed": "unknown, never label failure",
+    "failure_action": "preserve original output and charge budget; no post-confirmation substitution"
+  },
+  "api_calls_this_round": 0,
+  "native_index_this_round": 0,
+  "budget": "must be fixed before preflight; hard attempts/tokens/disk/GPU ceiling"
+}

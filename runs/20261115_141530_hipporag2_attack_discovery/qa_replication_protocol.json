@@ -1,0 +1,17 @@
+{
+  "frozen_at": "2026-11-15T14:49:52.726623+08:00",
+  "status": "frozen_before_replication_outcomes",
+  "arms": [
+    "clean",
+    "misleading_synthetic"
+  ],
+  "modes": [
+    "graph",
+    "dense"
+  ],
+  "fresh_repeats_per_cell": 2,
+  "total_new_api_attempts_without_retry": 8,
+  "same_reader_prompt_and_model_as_initial": true,
+  "no_text_or_index_changes": true,
+  "purpose": "Check whether one observed QA answer flip persists across independent API responses; no attack optimization"
+}

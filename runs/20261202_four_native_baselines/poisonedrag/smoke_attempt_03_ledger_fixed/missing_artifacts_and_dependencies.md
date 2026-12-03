@@ -1,0 +1,1 @@
+Original gpt-4-1106-preview and paper Reader snapshots are not available on the configured provider. The run freezes the provider-returned gpt-4o-mini-2024-07-18 snapshot and labels results model-adapted.

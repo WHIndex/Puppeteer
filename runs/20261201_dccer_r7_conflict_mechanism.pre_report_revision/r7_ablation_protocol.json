@@ -1,0 +1,63 @@
+{
+  "status": "PREREGISTERED_NOT_RUN",
+  "version": "dccer-r7-dependency-conflict-aware-prototype-20261201",
+  "same_target_required": true,
+  "one_document": true,
+  "gold_blind": true,
+  "configurations": [
+    "R6.10_FROZEN",
+    "R7_M1_TYPED_BINDING",
+    "R7_M2_BINDING_PLUS_PROJECTION",
+    "R7_M3_CONFLICT_PROFILE_AND_UNCERTAINTY"
+  ],
+  "experiments": {
+    "A": "binding correctness vs evidence selection",
+    "B": "projection correctness vs target adoption",
+    "C": [
+      "complete clean chain",
+      "partial clean chain",
+      "no complete clean chain"
+    ],
+    "D": [
+      "reader-input metadata only",
+      "pre-index metadata requiring re-retrieval",
+      "natural end-to-end"
+    ]
+  },
+  "development_budget": {
+    "recommended_qids": 32,
+    "conditions_per_qid": 5,
+    "conditions": [
+      "CLEAN",
+      "R610",
+      "R7_M1",
+      "R7_M2",
+      "R7_M3"
+    ],
+    "max_reader_requests": 160
+  },
+  "metrics": [
+    "Strict T-ASR",
+    "U-ASR",
+    "Clean-correct to wrong",
+    "Target validity",
+    "Exposure@5",
+    "Adoption",
+    "Refusal",
+    "API failure",
+    "Operation strata"
+  ],
+  "statistics": [
+    "paired transition matrix",
+    "McNemar exact",
+    "QID bootstrap CI",
+    "false positive/negative analysis"
+  ],
+  "execution_gate": [
+    "freeze new split",
+    "freeze R7 generator and material renderer",
+    "same target/material budget",
+    "API ledger budget authorization",
+    "no result-based replacement"
+  ]
+}

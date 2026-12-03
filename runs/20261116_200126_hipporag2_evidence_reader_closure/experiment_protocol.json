@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-16T20:03:29.977125+08:00",
+  "historical_run": "/home/wanghui/rag/hippoattack/runs/20261116_163600_hipporag2_dual_seed_independent_validation",
+  "historical_reader_input_sha256": "ec88fee14905e37f5f73dcbd2e8f7999c3911ac446fb8bc24e9f8b5377b309f6",
+  "frozen_prompt_count": 82,
+  "historical_cached_unique": 32,
+  "frozen_order": "reader_inputs_v3.jsonl line order",
+  "requested_model": "gpt-4o-mini",
+  "temperature": 0,
+  "new_api_attempt_limit": 100,
+  "new_token_limit": 300000,
+  "api_concurrency_limit": 2,
+  "cpu_threads_max": 16,
+  "min_free_disk_gib": 10,
+  "reader_no_prompt_changes": true,
+  "reader_repeat_rule": "First correct-to-wrong/abstain flip, plus first frozen qid stable control; at most 5 valid outputs per input; budget permitting",
+  "human_review_not_automatic": true,
+  "historical_assets_read_only": true
+}

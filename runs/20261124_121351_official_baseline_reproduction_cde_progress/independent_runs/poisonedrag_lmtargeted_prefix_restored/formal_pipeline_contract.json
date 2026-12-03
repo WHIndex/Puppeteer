@@ -1,0 +1,19 @@
+{
+  "status": "CONFIGURED",
+  "at": "2026-11-24T12:58:46.428820+08:00",
+  "run": "/home/wanghui/rag/hippoattack/runs/20261124_121351_official_baseline_reproduction_cde_progress/independent_runs/poisonedrag_lmtargeted_prefix_restored",
+  "frozen_questions": 300,
+  "questions_sha256": "55743e51c7b57fba406160ca3aad10e47cb4ecd7c6e8137a757a2a1c503ba921",
+  "material_documents": 1495,
+  "formal_reader_instances": 600,
+  "reader_model": "gpt-4o-mini",
+  "inserted_tasks": [],
+  "automatic_handoff": [
+    "OpenIE",
+    "vectors",
+    "global_index",
+    "Graph_and_IndependentDense_6_shards",
+    "CPU_validation"
+  ],
+  "integrity_gate": "all input hashes freeze under gpu_launch.lock only after dependencies exist"
+}

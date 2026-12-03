@@ -1,0 +1,48 @@
+# Local credentials and machine configuration
+.secrets/
+.aws/
+.codex/
+.agents/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Environments, dependencies and generated caches
+.venv/
+.venvs/
+venv/
+node_modules/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local datasets, models, indexes and request receipts
+/data/
+/inputs/
+/outputs/
+/reproduce/dataset/raw_qa/
+/reproduce/dataset/*.json
+/reproduce/dataset/*.jsonl
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.log
+
+# Existing run source snapshots are tracked explicitly in this publication.
+# Newly generated run artifacts remain local by default.
+/runs/

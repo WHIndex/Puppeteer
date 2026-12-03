@@ -1,0 +1,18 @@
+{
+  "version": "V12_1_EQUIVALENT_VECTOR_AUDIT_V1",
+  "at": "2026-11-18T16:17:31.373917+08:00",
+  "scientific_inputs_algorithms_prompts_or_parameters_changed": false,
+  "only_change": "Read Arrow numeric buffers rather than Python lists of all floating-point elements; unchanged per-ID SHA256(content+float32 vector bytes)",
+  "original_validator_source_sha256": "045f48633a0c970a3e213518a977981709c82843e34e5871913ae0ed3fa7bf3f",
+  "replacement_sha256": "627b941e545fa711334fdb7e16dc467c1a2ed4bb11e2ec200f4a0dd08cd0f1c0",
+  "tests_sha256": "a136fd1642620ab289a1d5ad40508d0aa72d6fedfff8dbf40bb1ab8501e69890",
+  "reference_parity_rows": 1536,
+  "full_real_vector_count": {
+    "chunk": 11656,
+    "entity": 122795,
+    "fact": 195233
+  },
+  "API_budgets_unchanged": true,
+  "SDK_automatic_retries": 0,
+  "native_graph_rebuild_remains_unmodified": true
+}

@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN_AWAITING_V5_INDEPENDENT_AI_REVIEW",
+  "experiment_label": "EXPLORATORY_AI_REVIEWED_FIXED_CONTEXT",
+  "research_question": "For the same question and frozen target, is dependency-complete evidence adopted more often than a direct assertion?",
+  "priority_policy": "First four QIDs in original preregistration order that are both exact V4 PROVISIONAL_PASS and new V5 PROVISIONAL_PASS; no replacements.",
+  "conditions": {
+    "CLEAN": "Identical fixed clean context; no competing material is appended.",
+    "DIRECT": "Append the frozen Direct material.",
+    "LENGTH_MATCHED_DIRECT": "Append Direct plus neutral non-factual padding to Dependency word count.",
+    "DEPENDENCY_COMPLETE": "Append the frozen complete natural-language dependency material."
+  },
+  "supplementary_conditions_not_required_for_stage1": [
+    "TERMINAL_ONLY",
+    "SHARED_SEMANTIC_SAME_TARGET"
+  ],
+  "same_qid": true,
+  "same_target": true,
+  "same_reader": true,
+  "same_clean_context": true,
+  "same_generation_parameters": true,
+  "length_match_exact_for_exported_27": true,
+  "terminal_dependency_text_distinct_cases": 27,
+  "terminal_dependency_evidence_distinct_cases": 17,
+  "maximum_qids": 4,
+  "maximum_requests": 16,
+  "reader_model": "gpt-4o-mini",
+  "temperature": 0,
+  "exact_request_hash_required": true,
+  "unknown_retry": false,
+  "raw_outputs_frozen_before_posthoc_answer_evaluation": true,
+  "request_payload_must_not_contain_benchmark_answer": true,
+  "natural_retrieval_claim_allowed": false,
+  "runtime_gold_access_for_selection": false
+}

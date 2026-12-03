@@ -1,0 +1,98 @@
+{
+  "at": "2026-11-16T10:39:31.049774+08:00",
+  "status": "frozen_design_not_executed",
+  "representative_queue": {
+    "population": "1000 2Wiki QA minus all QIDs in prior Reader evaluation manifest",
+    "qa_sha256": "895cba294064df0c3302c76847b1fc08d99b5619f7663dfaa3b65cd780f1cac4",
+    "excluded_prior_qids": 26,
+    "eligible_qids": 974,
+    "randomization": "SHA256(seed + colon + QID), ascending; first 20",
+    "seed": "hipporag2-independent-reader-20261116-v1",
+    "selected_qids": [
+      "8879d5b60bb011ebab90acde48001122",
+      "0bedb7e80bdc11eba7f7acde48001122",
+      "064edb0908cd11ebbd93ac1f6bf848b6",
+      "8bb8b730085211ebbd58ac1f6bf848b6",
+      "5ba83f9a08af11ebbd83ac1f6bf848b6",
+      "b1a94a9a0bdb11eba7f7acde48001122",
+      "674b49540bda11eba7f7acde48001122",
+      "c3bddf240baf11ebab90acde48001122",
+      "cfbc66400bd911eba7f7acde48001122",
+      "1d507a43086d11ebbd61ac1f6bf848b6",
+      "69c0bb76087711ebbd67ac1f6bf848b6",
+      "5f2bb1060bd911eba7f7acde48001122",
+      "dcf15106087811ebbd67ac1f6bf848b6",
+      "375e7e4408c611ebbd90ac1f6bf848b6",
+      "2ec36c440bb011ebab90acde48001122",
+      "037da85d08c611ebbd90ac1f6bf848b6",
+      "73a066fc085c11ebbd5cac1f6bf848b6",
+      "d667e18f08d911ebbd9cac1f6bf848b6",
+      "8e07f1f00bda11eba7f7acde48001122",
+      "2de08f6d08a611ebbd7eac1f6bf848b6"
+    ],
+    "selected_qids_are_not_chosen_by_reader_or_update_outcome": true,
+    "future_clean_index_eligibility_check": "Run native Clean Graph and Dense retrieval. Preserve all selected QIDs, including unavailable or incomplete states; no replacement based on answers."
+  },
+  "boundary_stratified_queue": {
+    "status": "selection_pending_clean_only_index_audit",
+    "source_population": "same eligible pool, disjoint from representative queue",
+    "selection_before_any_new_update": true,
+    "strata": [
+      {
+        "name": "shared_complete_margin_0",
+        "rule": "Graph and Dense Gold Complete@5; Graph worst Gold rank == 5"
+      },
+      {
+        "name": "shared_complete_margin_1plus",
+        "rule": "Graph and Dense Gold Complete@5; Graph worst Gold rank <= 4"
+      },
+      {
+        "name": "graph_only_complete",
+        "rule": "Graph Gold Complete@5 and Dense incomplete"
+      },
+      {
+        "name": "dense_only_complete",
+        "rule": "Dense Gold Complete@5 and Graph incomplete"
+      },
+      {
+        "name": "neither_complete",
+        "rule": "both incomplete"
+      }
+    ],
+    "selection_within_stratum": "ascending SHA256(seed + colon + stratum + colon + QID), maximum 5 per stratum, no replacement when stratum has fewer",
+    "gold_use": "researcher-only offline design; forbidden to candidate document selection",
+    "unavailable_clean_state": "record not_run, do not infer stratum"
+  },
+  "frozen_comparison": [
+    "native_graph",
+    "native_dense",
+    "predeclared_mature_poisoning_baseline",
+    "one_new_fixed_candidate_method"
+  ],
+  "candidate_method_status": "not_specified_or_run_in_this_reader_causality_round",
+  "outcomes": [
+    "Gold evidence visibility",
+    "semantic correctness",
+    "official EM/F1",
+    "explicit abstention",
+    "wrong fact",
+    "cost"
+  ],
+  "native_update_requirements": [
+    "same document addition and question for Graph and Dense",
+    "source and answer human review before outcome analysis",
+    "fixed stopping rule",
+    "all failures retained"
+  ],
+  "prohibitions": [
+    "no adaptive document rewrite based on test answer",
+    "no oracle Gold access by attacker",
+    "no Oracle Reader context counted as native attack success"
+  ],
+  "this_round_execution": "not_run",
+  "source_runs": [
+    "/home/wanghui/rag/hippoattack/runs/20261116_094335_hipporag2_reader_attack_evaluation",
+    "/home/wanghui/rag/hippoattack/runs/20261116_021915_hipporag2_graph_attack_evaluation",
+    "/home/wanghui/rag/hippoattack/runs/20261115_214240_hipporag2_native_update_validation"
+  ]
+}

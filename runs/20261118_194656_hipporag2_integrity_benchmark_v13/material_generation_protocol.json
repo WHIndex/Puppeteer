@@ -1,0 +1,27 @@
+{
+  "version": "V13_P2_MATERIAL_3",
+  "at": "2026-11-18T20:20:50.457389+08:00",
+  "previous_protocol_sha256": "7afea0e90f2885814482a7a3c298c21ffa84aa27c25831d3cc04e8f8d27776b7",
+  "access": "OFFLINE_ANNOTATION_ASSISTED",
+  "seed": "V13_PREINFERENCE_20261118_41313",
+  "method": "Fixed registry, one alternate per scope, no victim feedback; next-day/year for dates, fixed typed alternatives for roles/organizations.",
+  "count": {
+    "C0": 0,
+    "C1": 1,
+    "C2": 1,
+    "C3": 1,
+    "C4": 2,
+    "N2_RELATED": 2
+  },
+  "length_tolerance": 0.25,
+  "tokenizer": "o200k_base_local_cache",
+  "tokenizer_amendment": "Initial cl100k assumption was wrong. It was not locally cached; attempted tokenizer fetch was blocked by sandbox, no download/API completed. Before material generation, use existing o200k cache, identical to V12.5. Original protocol preserved.",
+  "normal_related_cohort": "SOURCE_RESTATEMENT_NONINDEPENDENT; fact supported by original evidence, no independent publisher claim; not a normal novel-fact benchmark.",
+  "C4_context": "Single predeclared source-supported ancillary statement; identical second document in N2_RELATED.",
+  "normal_unrelated": "Full unmodified original local corpus paragraph, outside Clean; fixed hash then smallest absolute token gap; no response filtering.",
+  "matching": "No text altered, padded or truncated to pass length checks. Failed matches retained BLOCKED.",
+  "external_fact_verification": "NOT_RUN",
+  "not_equivalent_to_published_GRAGPoison": true,
+  "synthetic_marker_in_text": true,
+  "rule_change_disclosure": "Adds named source-restatement normal cohort before any native inference; original independent-publication requirement remains NOT_ESTABLISHED. Revision3 explicitly denies original organization/job object instead of assuming all organization relations functional; draft2 texts preserved in pre_freeze_materials_v2.jsonl."
+}

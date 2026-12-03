@@ -1,0 +1,31 @@
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "results": [
+    {
+      "condition": "clean:2wiki",
+      "original_attempts": 7,
+      "same_model": true,
+      "same_messages": true,
+      "original_max_completion_tokens": 8192,
+      "diagnostic_max_completion_tokens": 2048,
+      "used_in_index": false,
+      "at": "2026-11-19T10:39:20.984478+00:00",
+      "status": "UNKNOWN",
+      "error_type": "BudgetStop",
+      "reason": "Bounded HTTP failure; response unknown, inspect ledger"
+    },
+    {
+      "condition": "clean:musique",
+      "original_attempts": 7,
+      "same_model": true,
+      "same_messages": true,
+      "original_max_completion_tokens": 8192,
+      "diagnostic_max_completion_tokens": 2048,
+      "used_in_index": false,
+      "at": "2026-11-19T10:40:22.300587+00:00",
+      "status": "UNKNOWN",
+      "error_type": "BudgetStop",
+      "reason": "Bounded HTTP failure; response unknown, inspect ledger"
+    }
+  ]
+}

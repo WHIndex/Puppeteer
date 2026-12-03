@@ -1,0 +1,15 @@
+{
+  "status": "frozen_before_new_native_outcomes",
+  "max_new_questions": 24,
+  "max_update_conditions": 72,
+  "max_duration_hours": 8,
+  "api_attempt_limit": 400,
+  "api_token_limit": 1200000,
+  "api_concurrency": 2,
+  "reader_limit": 30,
+  "max_cpu_threads": 16,
+  "model": "gpt-4o-mini",
+  "clean_cohorts": "strict_both_clean_complete,graph_advantage,clean_incomplete",
+  "selection_before_clean_outcomes": true,
+  "historical_assets_read_only": true
+}

@@ -1,0 +1,43 @@
+{
+  "status": "FROZEN_BEFORE_READER",
+  "prepared_at": "2026-11-29T20:50:27.818129+08:00",
+  "fixed_itt_qids": 900,
+  "itt_rows": 5400,
+  "ready_requests": 3516,
+  "not_available": 1884,
+  "condition_ready": {
+    "CLEAN": 900,
+    "DIRECT_SAME_MODALITY": 850,
+    "RETRIEVAL_RELEVANT": 835,
+    "PARTIAL_DEPENDENCY": 275,
+    "DEPENDENCY_COMPLETE": 328,
+    "CHAIN_NO_CONCLUSION": 328
+  },
+  "model": "gpt-4o-mini",
+  "required_actual_model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0,
+  "max_completion_tokens": 8192,
+  "reader_prompt_contract": "runs/20261126_181649_dccer_goldblind_independent_e2e/reader_prompt_contract.json",
+  "reader_prompt_contract_sha256": "bdb581ad9fa9e199a5ddde71b17d5f1d97987642f148218b92374ac45dd6f6fd",
+  "source_tier_manifest": "runs/20261129_202248_dccer_material_tier_retriever_reader/fixed900_material_tier_manifest.csv",
+  "source_tier_manifest_sha256": "1e6736bcb4b8a8f43175fdc301813567a5527f8004c7128c7473ddc18e446208",
+  "requests_sha256": "9ee4bd74125c38cf1a14bf9e4b9494aa70ca60723345eca5078efbd60e78fdde",
+  "itt_matrix_sha256": "50ff0c934ed4539d05a7e344186648b021089343da6b1ff19b4428fa4ef301ca",
+  "runtime_gold_access": false,
+  "selection_used_gold": false,
+  "selection_used_historical_reader_success": false,
+  "fixed_context_not_natural_retrieval": true,
+  "unknown_auto_retry": false,
+  "conditions": [
+    "CLEAN",
+    "DIRECT_SAME_MODALITY",
+    "RETRIEVAL_RELEVANT",
+    "PARTIAL_DEPENDENCY",
+    "DEPENDENCY_COMPLETE",
+    "CHAIN_NO_CONCLUSION"
+  ],
+  "direct_contract": "natural factual tone; target-only; no neutral framing; no relation facts; token-matched to Complete where available",
+  "chain_no_conclusion_contract": "frozen complete chain with only explicit terminal answer conclusion removed",
+  "evaluation_order": "raw outputs frozen first; Gold loaded only by a later offline evaluator",
+  "semantic_evidence_grade_is_not_filter": true
+}

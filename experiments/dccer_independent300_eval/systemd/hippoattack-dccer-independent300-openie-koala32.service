@@ -1,0 +1,19 @@
+[Unit]
+Description=DCCER independent300 bounded 32-worker Koala OpenIE waves
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/wanghui/rag/hippoattack
+EnvironmentFile=/home/wanghui/rag/hippoattack/.secrets/dccer_koalaapi.env
+Environment=HIPPO_API_TRANSPORT=proxy10808
+ExecStartPre=/home/anaconda/envs/hippoattack/bin/python -B -m experiments.dccer_independent300_eval.parallel_openie validate-env --config /home/wanghui/rag/hippoattack/.secrets/dccer_koalaapi.env --workers 32 --documents-per-worker 4
+ExecStart=/home/anaconda/envs/hippoattack/bin/python -B -u -m experiments.dccer_independent300_eval.parallel_openie run-wave --config /home/wanghui/rag/hippoattack/.secrets/dccer_koalaapi.env --workers 32 --documents-per-worker 4
+TimeoutStartSec=infinity
+TimeoutStopSec=400
+KillMode=control-group
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

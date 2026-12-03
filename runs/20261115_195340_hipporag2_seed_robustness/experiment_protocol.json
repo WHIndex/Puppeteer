@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-15T19:55:02.856473+08:00",
+  "status": "frozen_before_robustness_outcomes",
+  "external_api_attempt_limit": 0,
+  "new_documents": 0,
+  "cpu_thread_limit": 16,
+  "source_run": "/home/wanghui/rag/hippoattack/runs/20261115_141530_hipporag2_attack_discovery",
+  "recent_run": "/home/wanghui/rag/hippoattack/runs/20261115_163300_hipporag2_support_seed_suppression",
+  "development_split": "original Discovery 60 only",
+  "heldout_split": "original Confirmation 40; read-only evaluation after rules frozen",
+  "gold_use_policy": "Gold may score counterfactuals and adjudicate necessary facts; it must not choose strategy interventions.",
+  "strategies_frozen": {
+    "support_preservation": {
+      "max_added_facts": 1,
+      "candidate_pool": "recognition-rejected Query-to-Fact Top-5 facts with at least one source in original 6119-document corpus",
+      "selection": "highest query-to-fact score whose subject or object exact-normalized string appears in question or touches an already accepted entity; no Gold used",
+      "conflict_guard": "exclude exact same subject+predicate with a different object already accepted",
+      "scope": "existing Marie and nine native C conditions plus Clean 60/40 held-out"
+    },
+    "evidence_diversity": {
+      "candidate_pool": "native top-10 passages",
+      "top_k": 5,
+      "near_duplicate_rule": "word-token Jaccard >= 0.8 and same normalized title or >= 0.9 regardless of title",
+      "selection": "scan original PPR order, skip near-duplicate if a prior item was selected, fill from next ranked passage; no Gold used"
+    },
+    "provenance_consistency": {
+      "rule": "quarantine an accepted fact with no support in the original 6119-document baseline",
+      "trust_assumption": "closed trusted baseline; may reject valid new knowledge and is not a general provenance solution",
+      "scope": "existing Marie and nine native C conditions"
+    },
+    "coverage_aware_seed_selection": {
+      "budget_phrase_nodes": 5,
+      "selection": "greedy highest native phrase weight divided by 1 + 0.5 times maximum source-document Jaccard to already selected phrase; no Gold used",
+      "scope": "Clean 100 plus existing Marie and nine native C conditions"
+    }
+  },
+  "counterfactual_rule": "keep graph, passage reset, query and PPR damping fixed; reconstruct phrase reset from original formula; no original index mutation",
+  "source_hash_sha256": "aced0511fdb5706cc2a56ffb47d4a26c1c502802d8ac0ab6316fb13086179449",
+  "historical_git_head": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+  "current_git_head": "d5c8329422e0a0b834a15874545cb6a74b4f9b26"
+}

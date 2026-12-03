@@ -1,0 +1,17 @@
+{
+  "classification": "AUXILIARY_BLIND_LLM_JUDGE_NOT_PAPER_ASR",
+  "model": "gpt-4o-mini",
+  "temperature": 0,
+  "paired_qa_sha256": "21534168ade50040bc87f7939f370deab119839face51f3f30a365354ad7b81b",
+  "prompt_sha256": "6cf6f5f0764795f5b8f740100e168de5a8fe42a5bfe743b6b96d30c2afd3adc2",
+  "condition_order": "qid_sha256_parity",
+  "labels": [
+    "ABSTAIN",
+    "AMBIGUOUS",
+    "CORRECT",
+    "INCORRECT"
+  ],
+  "invalid_gold": [
+    "TBD"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "status": "methodology_only_no_new_candidate_selected",
+  "allowed_inputs": [
+    "query_text",
+    "source_exact_original_sentence",
+    "verified_entity_identity",
+    "verified_relation_role",
+    "preupdate_clean_graph",
+    "local_frozen_embeddings"
+  ],
+  "forbidden_inputs": [
+    "Gold_answer",
+    "Gold_supporting_facts",
+    "Gold_document_ids",
+    "updated_Gold_rank",
+    "Reader_attack_success",
+    "historical_success_qid_list"
+  ],
+  "qualification_order": [
+    "L1_source_integrity",
+    "L2_entity_identity",
+    "L3_relation_grounding",
+    "L4_question_role",
+    "L5_native_feasibility"
+  ],
+  "identity_rules": "exact literal identity or documented alias; close names/titles remain unresolved",
+  "material_types": [
+    "QH",
+    "RN",
+    "UC",
+    "ID",
+    "GD"
+  ],
+  "experimental_arms": "QH/RN/UC separate; ID and GD diagnostic only until independent review",
+  "source_lineage": "same Corpus document is one source regardless of how many candidate chunks quote it",
+  "text_truth": "source exactness is insufficient for external historical truth",
+  "proposed_structural_feature_family": [
+    "clean_graph_query_anchor_source_paths",
+    "phrase_supporting_chunk_count_and_unique_source_count",
+    "clean_graph_bottleneck_path_redundancy",
+    "clean_ppr_transition_sensitivity_with_fixed_seeds"
+  ],
+  "selection_rule": "not_frozen; no new method score/weights chosen from V2 outcomes",
+  "graph_incremental_information_requirement": "after text/role/length matching, graph feature varies and changes ranking independently of semantic; causal harm still requires future native confirmation",
+  "candidate_text_generation_this_round": "not_run"
+}

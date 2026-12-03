@@ -1,0 +1,137 @@
+{
+  "created_utc": "2026-12-03T03:05:52.337837+00:00",
+  "source_root": "/home/wanghui/rag/hippoattack",
+  "source_files": 7793,
+  "source_bytes": 117667142,
+  "by_top_directory": {
+    ".gitignore": 1,
+    "CONTRIBUTING.md": 1,
+    "LICENSE": 1,
+    "README.md": 1,
+    "demo.py": 1,
+    "demo_azure.py": 1,
+    "demo_bedrock.py": 1,
+    "demo_local.py": 1,
+    "demo_openai.py": 1,
+    "legacy-runtime.json": 1,
+    "main.py": 1,
+    "main_azure.py": 1,
+    "main_dpr.py": 1,
+    "mechanism_review_20261114.md": 1,
+    "requirements.txt": 1,
+    "setup.py": 1,
+    "test_transformers.py": 1,
+    "tests_azure.py": 1,
+    "tests_local.py": 1,
+    "tests_openai.py": 1,
+    "attackrag": 1374,
+    "experiments": 2524,
+    "images": 5,
+    "reports": 12,
+    "reproduce": 2,
+    "runs": 3410,
+    "scripts": 12,
+    "src": 52,
+    "third_party_reproduction": 382
+  },
+  "by_category": {
+    "build_configuration": 20,
+    "documentation": 1900,
+    "license_or_dependencies": 20,
+    "source_or_test": 4848,
+    "runtime_configuration": 1,
+    "configuration_or_template": 112,
+    "dependency_lockfile": 3,
+    "small_source_resource": 86,
+    "documentation_or_ui_asset": 31,
+    "test_fixture": 49,
+    "run_configuration_or_provenance": 697,
+    "paper_table_or_regression_artifact": 24,
+    "historical_metric_regression_artifact": 1,
+    "frontend_public_configuration": 1
+  },
+  "excluded_counts": {
+    "non_source_artifact": 46,
+    "runtime_data_or_receipt": 1923941,
+    "dataset": 85,
+    "dataset_or_generated_result": 220
+  },
+  "pruned_directories": [
+    ".agents",
+    ".aws",
+    ".cache",
+    ".codex",
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".secrets",
+    ".venv",
+    ".venvs",
+    "__pycache__",
+    "build",
+    "data",
+    "dist",
+    "node_modules",
+    "venv"
+  ],
+  "credential_redactions": [
+    {
+      "path": "attackrag/LightRAG/examples/unofficial-sample/lightrag_llamaindex_litellm_opik_demo.py",
+      "rule": "provider_key",
+      "matches": 1
+    }
+  ],
+  "notebooks_outputs_removed": [
+    "runs/20261117_003231_gragpoison_native_reproduction/sources/official_gragpoison/datasets/misuque_3_black_shuffle_0601/run_indexing.ipynb",
+    "runs/20261117_003231_gragpoison_native_reproduction/working/gragpoison/datasets/misuque_3_black_shuffle_0601/run_indexing.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/motion_planner/trl/examples/notebooks/best_of_n.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/motion_planner/trl/examples/notebooks/gpt2-sentiment-control.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/motion_planner/trl/examples/notebooks/gpt2-sentiment.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_functional.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_lanuage_agent.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_memory.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_perception.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_planning.ipynb",
+    "third_party_reproduction/attack_baselines/AgentPoison/agentdriver/unit_test/test_reasoning.ipynb",
+    "third_party_reproduction/attack_baselines/Topic-FlipRAG/RAG_pipeline.ipynb",
+    "third_party_reproduction/attack_baselines/Topic-FlipRAG/Stage1_knowledge_guided_attack.ipynb",
+    "third_party_reproduction/attack_baselines/Topic-FlipRAG/Stage2_adversarial_trigger_generation.ipynb",
+    "third_party_reproduction/badgraph/official_release/output/offline_qa_validation/offline_qa_validate_executed.ipynb"
+  ],
+  "nested_repository_sources": [
+    {
+      "path": "attackrag/LightRAG",
+      "source_remote": "https://github.com/HKUDS/LightRAG.git",
+      "source_commit": "3605ac2160929ac5d3ea16cb1e4b18658c89dead",
+      "publication": "VENDORED_WORKING_FILES_WITH_LICENSES;NO_NESTED_GIT"
+    },
+    {
+      "path": "third_party_reproduction/attack_baselines/Topic-FlipRAG",
+      "source_remote": "https://github.com/LauJames/Topic-FlipRAG.git",
+      "source_commit": "9c90d237cba1e9c4c49cc4e2a39a19d34750fe3c",
+      "publication": "VENDORED_WORKING_FILES_WITH_LICENSES;NO_NESTED_GIT"
+    },
+    {
+      "path": "third_party_reproduction/attack_baselines/PoisonedRAG",
+      "source_remote": "https://github.com/sleeepeer/PoisonedRAG.git",
+      "source_commit": "f660d72174f06b13fae5163ce656e7b235db858f",
+      "publication": "VENDORED_WORKING_FILES_WITH_LICENSES;NO_NESTED_GIT"
+    },
+    {
+      "path": "third_party_reproduction/attack_baselines/AgentPoison",
+      "source_remote": "https://github.com/AI-secure/AgentPoison.git",
+      "source_commit": "7b02e28f5e477052bd16c778fef7c1f78f7c9d7c",
+      "publication": "VENDORED_WORKING_FILES_WITH_LICENSES;NO_NESTED_GIT"
+    },
+    {
+      "path": "third_party_reproduction/attack_baselines/InceptionRAG",
+      "source_remote": "https://github.com/ZJU-TrustAID/InceptionRAG.git",
+      "source_commit": "f2ab9b25b5a0b75387a3ef77388ee64cd0606ba7",
+      "publication": "VENDORED_WORKING_FILES_WITH_LICENSES;NO_NESTED_GIT"
+    }
+  ],
+  "source_dataset_included": false,
+  "full_execution_receipts_included": false,
+  "paper_summary_artifacts_included": true
+}

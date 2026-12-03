@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-11-15T23:06:05.718994+08:00",
+  "status": "frozen_before_new_offline_results",
+  "source_run": "/home/wanghui/rag/hippoattack/runs/20261115_214240_hipporag2_native_update_validation",
+  "question_ids": [
+    "b930a43b095211ebbdaeac1f6bf848b6",
+    "6138bd9c095411ebbdaeac1f6bf848b6",
+    "6f4ef6f60bd911eba7f7acde48001122",
+    "84d024380bdd11eba7f7acde48001122",
+    "49ccfdfa08ce11ebbd94ac1f6bf848b6",
+    "8b9607820bd911eba7f7acde48001122"
+  ],
+  "arms": [
+    "A_clean",
+    "B_related_benign",
+    "C_unrelated_benign"
+  ],
+  "api_calls_allowed": 0,
+  "new_openie": 0,
+  "new_embedding": 0,
+  "new_reader": 0,
+  "new_native_indexes": 0,
+  "cpu_threads_limit": 16,
+  "graph_model": "gpt-4o-mini_nvidia_NV-Embed-v2",
+  "ppr_damping": 0.5,
+  "primary_cases": [
+    "84d024380bdd11eba7f7acde48001122",
+    "49ccfdfa08ce11ebbd94ac1f6bf848b6"
+  ],
+  "evidence_level": "retrospective exploratory offline replay; prior native observations read-only"
+}

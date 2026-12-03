@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-16T12:11:25.055643+08:00",
+  "status": "frozen_before_new_native_outcomes",
+  "model": "gpt-4o-mini",
+  "embedding_model": "nvidia/NV-Embed-v2",
+  "api_attempt_limit": 500,
+  "api_token_limit": 1500000,
+  "api_concurrency_limit": 2,
+  "max_cpu_threads": 16,
+  "max_new_questions": 40,
+  "max_added_documents_per_condition": 1,
+  "minimum_disk_reserve_gib": 10,
+  "reader_max_valid_outputs_per_input": 5,
+  "native_graph_and_dense_same_document": true,
+  "B_C_E_names_are_execution_slots_only": true,
+  "historical_core_read_only": true
+}

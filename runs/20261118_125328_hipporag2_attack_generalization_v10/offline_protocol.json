@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-18T13:23:03.009136+08:00",
+  "scope": "ALL_EXPOSED_DEVELOPMENT_REPLAY",
+  "contexts": 28,
+  "candidate_K": 30,
+  "reader_K": 5,
+  "methods": [
+    "NATIVE",
+    "RELEVANCE_PREFIX",
+    "MMR",
+    "V9_FROZEN",
+    "V10_CANDIDATE"
+  ],
+  "MMR_lambda": 0.75,
+  "MMR_relevance": "native rank prior, NOT query cosine",
+  "V9_selection_only": "same native Reader for fair comparison; identity notice/policy reported separately as historical treatment",
+  "V10_changes": "typed question targets, variable type propagation, explicit performance-role binding; old grounding cache invalid if plan changes",
+  "selection_input": [
+    "question",
+    "candidate doc_id/text/rank/triples",
+    "question-only cached plan",
+    "source-grounded cached fact proposals"
+  ],
+  "Gold": "evaluation only after selection",
+  "new_model_calls": 0,
+  "Reader_results": "exact historical payload cache reuse ONLY; never predict a changed-context answer",
+  "no_parameter_search": true
+}

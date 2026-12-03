@@ -1,0 +1,11 @@
+{
+  "case": "newton",
+  "condition": "same_name",
+  "budget": 3,
+  "campaign": "/home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign",
+  "api_calls": false,
+  "qa": false,
+  "gpu": false,
+  "started_at": "2026-11-14T11:06:02+08:00",
+  "script_sha256": "168c66039df41b0b89947780b27d6b5cd8db6ee638efca5dd1ac756ff89872ac"
+}

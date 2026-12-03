@@ -1,0 +1,5 @@
+# 安全A会贡献充分性评估
+
+当前最坚实的新事实不是更高ASR，而是三方法在EPH/检索排挤上呈现完全不同的机制剖面。Native严格EPH远高于两种公开Baseline，而两种Baseline主要依靠Top-5占位破坏Gold链。该分解具有独立安全测量价值。
+
+尚未充分的部分是Gold-blind预算曲线与风险预测的独立验证。只有联合模型在未见QID上稳定优于budget-only、evidence-only和query-only，并在Graph/Dense上校准，才可将其主张为算法贡献。否则应把SGDPC定位为关系定位模块，而非风险模型贡献。

@@ -1,0 +1,50 @@
+[
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_4a7666ec82d883cb7468",
+    "qid": "b7de2a860bd911eba7f7acde48001122",
+    "chain_label": "FULL_CHAIN_SUPPORTED",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "West of Shanghai explicitly names John Farrow as director; John Farrow document calls Maureen O'Sullivan his wife."
+  },
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_4a7666ec82d883cb7468",
+    "qid": "285016800bda11eba7f7acde48001122",
+    "chain_label": "FULL_CHAIN_SUPPORTED",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "The Unholy Wife explicitly names John Farrow as director; John Farrow document calls Maureen O'Sullivan his wife."
+  },
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_8a3f7c921c4afa40c2ce",
+    "qid": "7a010b1408c011ebbd8aac1f6bf848b6",
+    "chain_label": "FULL_CHAIN_SUPPORTED",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "Both film-director links and both birth dates occur in the selected support sentences; 1957 is later than 1899, matching the comparison answer."
+  },
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_8a3f7c921c4afa40c2ce",
+    "qid": "109f949808bf11ebbd8aac1f6bf848b6",
+    "chain_label": "FULL_CHAIN_SUPPORTED",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "Both film-director links and both birth dates occur in the selected support sentences; 1899 is earlier than 1930, matching the comparison answer."
+  },
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_c221e1219d89febe1e17",
+    "qid": "047992200bdc11eba7f7acde48001122",
+    "chain_label": "PREDICATE_NOT_SUPPORTED_BY_SELECTED_SENTENCE",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "The selected Gershwin sentence says he moved to Hollywood; it does not state his place of death."
+  },
+  {
+    "dataset": "2wiki",
+    "relation_id": "R_c221e1219d89febe1e17",
+    "qid": "bd8cb9320bdb11eba7f7acde48001122",
+    "chain_label": "PREDICATE_NOT_SUPPORTED_BY_SELECTED_SENTENCE",
+    "review_scope": "BENCHMARK_SUPPORT_SENTENCES_AND_DOCUMENT_TITLES",
+    "note": "The selected Gershwin sentence says he moved to Hollywood; it does not state his place of death."
+  }
+]

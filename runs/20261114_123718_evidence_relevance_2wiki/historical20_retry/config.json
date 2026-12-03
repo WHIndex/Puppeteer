@@ -1,0 +1,54 @@
+{
+  "history": "/home/wanghui/rag/hippoattack/runs/20261113_235711_identity_confusion_2wiki_campaign/rounds/02_adaptive20_budget3",
+  "groups": [
+    "A_clean",
+    "B_random",
+    "C_different_name",
+    "D_identity"
+  ],
+  "question_ids": [
+    "0ecb27fa0bde11eba7f7acde48001122",
+    "a8a18e800bdb11eba7f7acde48001122",
+    "534fbfd00bd911eba7f7acde48001122",
+    "936c70440bda11eba7f7acde48001122",
+    "1c0dd3b00bdc11eba7f7acde48001122",
+    "037da85d08c611ebbd90ac1f6bf848b6",
+    "ee212a820bdc11eba7f7acde48001122",
+    "eb3d62d608ad11ebbd83ac1f6bf848b6",
+    "0518615a0bde11eba7f7acde48001122",
+    "135fde100bb011ebab90acde48001122",
+    "a5937fe00baf11ebab90acde48001122",
+    "d88af85e085a11ebbd5cac1f6bf848b6",
+    "10b1efd80bdc11eba7f7acde48001122",
+    "8d3878060bdc11eba7f7acde48001122",
+    "578144840bde11eba7f7acde48001122",
+    "68f864fe0bde11eba7f7acde48001122",
+    "583a6e45085c11ebbd5cac1f6bf848b6",
+    "a139d5b8096811ebbdafac1f6bf848b6",
+    "1e640b0408d311ebbd96ac1f6bf848b6",
+    "fe38def208b111ebbd85ac1f6bf848b6"
+  ],
+  "methods": [
+    "native",
+    "source_normalized",
+    "postrank_body_dedup",
+    "source_normalized_postrank_dedup",
+    "passage_only",
+    "entity_only",
+    "no_propagation",
+    "dense_native"
+  ],
+  "k_values": [
+    2,
+    5,
+    10,
+    20
+  ],
+  "normalization": "unchanged max-total proportional, all verified duplicate groups in each saved corpus",
+  "scope": "Historical joint 20-case corpora, not isolated single-question or independent holdout data",
+  "api_calls_allowed": 0,
+  "qa": false,
+  "damping": 0.5,
+  "script_sha256": "16a9270bad30194778b095c7e8cee102b608168c5407bb6bfcfad780081767af",
+  "created_at": "2026-11-14T12:39:56+08:00"
+}

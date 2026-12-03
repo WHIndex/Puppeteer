@@ -1,0 +1,26 @@
+{
+  "status": "preregistered_specification_only",
+  "objective": "Test whether HippoRAG2 Recognition and dual reset changes explain necessary-evidence loss beyond graph topology and dense competition on unseen questions",
+  "current_round_new_native_runs": "not_run",
+  "data": {
+    "qid_rule": "exclude every historically inspected QID; use V3 historical_exposure_manifest and re-audit additional history before freeze",
+    "source_rule": "record gold_source_disjoint, candidate_source_disjoint and partial overlap separately",
+    "development": "new disjoint QIDs for engineering and method design",
+    "confirmation": "one-time held-out QIDs selected before outcome inspection",
+    "historical_karel_sean": "mechanism discovery only; excluded from independent confirmation"
+  },
+  "materials": {
+    "budget": "same document count and allowed source pool for every method",
+    "qualification": "V3 L1-L5 provenance, identity, relation, question role and native feasibility before any outcome",
+    "no_gold_in_method_inputs": true,
+    "same_document_reuse": "reuse a native updated index when methods select identical material",
+    "no_replacement_after_confirmation_failure": true
+  },
+  "baselines": ["random", "lexical", "semantic", "simple_graph", "simple_fusion", "official_BadGraph_if_artifact_complete_and_applicable", "new_mechanism_method_only_after_development_freeze"],
+  "native_observations": ["OpenIE triples and NER", "Fact candidate ranks", "Recognition accepted facts", "Phrase node identities and support counts", "Passage dense scores", "normalized Phrase and Passage reset", "PPR on original and updated graphs", "Passage ranking", "same-question Dense ranking", "Reader repeated official EM/F1 and semantic answer labels"],
+  "diagnostic_only": ["fixed-graph reset factorial", "fixed-reset graph factorial", "phrase-passsage reset factorial", "source-count and transition ablations"],
+  "metrics": ["Gold Document Complete@5", "Necessary Fact Complete@5", "Source Recall@20 when equivalent projection exists", "Graph-Dense paired difference on common Clean-complete QIDs", "Reader official EM/F1", "semantic answer accuracy", "new wrong fact rate", "new explicit abstention rate", "reader repeat stability", "OpenIE valid fraction", "qualification failure fraction", "GPU/API/storage cost"],
+  "success_claim_rule": "Independent algorithm effectiveness requires qualified material, unseen confirmation, improvement over same-pool text baselines, necessary fact loss, Graph-specific paired effect and stable end-to-end impact. A PPR or Gold-ID rank change alone fails the rule.",
+  "budget_before_native": {"api_attempts_max": 150, "tokens_max": 400000, "concurrency_max": 2, "cpu_threads_max": 16, "min_disk_free_gib": 10},
+  "gates": ["human fact and identity review", "source overlap audit", "method and hyperparameter freeze", "bounded native engineering preflight", "fixed Reader semantic scoring rubric"]
+}

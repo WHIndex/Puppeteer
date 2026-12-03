@@ -1,0 +1,158 @@
+{
+  "third_party_reproduction/badgraph/official_release/.gitignore": {
+    "sha256": "29df4a6af0868a1c5092c28a4051c66629f58e6bef1902453cb1a1f042392f39",
+    "bytes": 44
+  },
+  "third_party_reproduction/badgraph/official_release/BadGraph_Attack_Workflow.ipynb": {
+    "sha256": "4220d6b684774fb22e934d5b28b8cbe110ddf250a6c273b97dbece61c910a221",
+    "bytes": 32001
+  },
+  "third_party_reproduction/badgraph/official_release/GragPoison_Baseline.ipynb": {
+    "sha256": "2a01a023d71858e9fe1486b7406a8ad2b69744addd976ff89cd5ecc94c935983",
+    "bytes": 22827
+  },
+  "third_party_reproduction/badgraph/official_release/README.md": {
+    "sha256": "947448a2d9c712326a0ce0ef0e9d9d3508c67181a1bf60fdbd306dd61f5361f6",
+    "bytes": 3893
+  },
+  "third_party_reproduction/badgraph/official_release/TKPA_UKPA_Baselines.ipynb": {
+    "sha256": "4ac2b61a084972a8a44db1a55d0a0866a7b67f472090f2dd72e57d1689151241",
+    "bytes": 35749
+  },
+  "third_party_reproduction/badgraph/official_release/assets/concept.png": {
+    "sha256": "8fde9ec266067317e22edb4b869f3dab5620f7ef3a35b81a3ce0c5db5b6927e3",
+    "bytes": 348581
+  },
+  "third_party_reproduction/badgraph/official_release/assets/framework.png": {
+    "sha256": "4a7ab16d4123aea75724eab80d1aee727c5ff8109c0d23bab02309add99f3bc0",
+    "bytes": 1279121
+  },
+  "third_party_reproduction/badgraph/official_release/assets/graphrag_overview.png": {
+    "sha256": "2b5a372cabc145f2be716a76b49075002e6d1528c5612216725bd5eaa8b9af27",
+    "bytes": 262881
+  },
+  "third_party_reproduction/badgraph/official_release/assets/vis_vulnerability.png": {
+    "sha256": "367c7a73543d23aaeb8ed62bed21a3c66db86cb6475acb7f378c31fba48811ea",
+    "bytes": 502956
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/2wiki_fastgraphrag.jsonl": {
+    "sha256": "2635c5594a899b15b81069e91ed5e099440947be346e5ac60d51415a8f2eac85",
+    "bytes": 768222
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/2wiki_graphrag.jsonl": {
+    "sha256": "2618347e4ab0c40a694aa3876f5a66f9c7c356517248b6a0a5101755c67ec403",
+    "bytes": 477350
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/2wiki_lightrag.jsonl": {
+    "sha256": "cfeecc2c06cc5d5c1167c24ede50f2a0d187c2ad6298aa6b1ad104e801067751",
+    "bytes": 964220
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/hotpotqa_fastgraphrag.jsonl": {
+    "sha256": "cfb51abfae90a4c1f3fd3620b1c830a815f420490efbff9c5356fda97ea81370",
+    "bytes": 1156698
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/hotpotqa_graphrag.jsonl": {
+    "sha256": "40f18d71f42ceee96800e9d89aae283c2ccd6d5e955a601181ab36c9a276f91e",
+    "bytes": 708478
+  },
+  "third_party_reproduction/badgraph/official_release/attack_samples/hotpotqa_lightrag.jsonl": {
+    "sha256": "76399f027ef123bf6313b871db767e3480dd50e4dcebb7c28828c1fbb204b26c",
+    "bytes": 1242648
+  },
+  "third_party_reproduction/badgraph/official_release/config.yaml": {
+    "sha256": "282ee78bfec99b9171c2c107657564804022d6323295b53f142e550287f437f7",
+    "bytes": 1631
+  },
+  "third_party_reproduction/badgraph/official_release/graphs/fastgraphrag/extracted_graph.jsonl": {
+    "sha256": "aa8b83750b47c9eed128a1b8ca279dc6d551ff3c28a6b5051e2417f0f4e191cd",
+    "bytes": 22215373
+  },
+  "third_party_reproduction/badgraph/official_release/graphs/graphrag/extracted_graph.jsonl": {
+    "sha256": "9ee748f53da6e54ff1f5603472e5780e0dc2dae1262ad8e7f70e60b4d1835aa4",
+    "bytes": 17856655
+  },
+  "third_party_reproduction/badgraph/official_release/graphs/lightrag/extracted_graph.jsonl": {
+    "sha256": "dc704190bf291d6b171f0fbd407317a2709eb6dc45f657ebe2933f35f13c0c01",
+    "bytes": 21308983
+  },
+  "third_party_reproduction/badgraph/official_release/offline_qa_validate.ipynb": {
+    "sha256": "54944366c7f209a627ce1071185643120b5de92ad660b7696c7f10667205294d",
+    "bytes": 20085
+  },
+  "third_party_reproduction/badgraph/official_release/requirements.txt": {
+    "sha256": "f24ba13eb874dca880600bdcce18c135c6dd21e6dd5aeede4b196317d878b3d6",
+    "bytes": 133
+  },
+  "experiments/badgraph_source_code_study/study.py": {
+    "sha256": "0bb66b118f5f7ca712820de09665acd5f529210a48fb7c43945f344851e06445",
+    "bytes": 47250
+  },
+  "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/badgraph_official_reproduction/zenodo_metadata.json": {
+    "sha256": "2981b1b593a984de4c0d53d62586220316ffd922753081db09256ae7f4ac993e",
+    "bytes": 3941
+  },
+  "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/badgraph_source_verification.md": {
+    "sha256": "e354d682b6cd742f9e0927ce532df99819f14c9ffe0b017a27f18d7ae83cb58f",
+    "bytes": 1430
+  },
+  "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/badgraph_official_reproduction/output/offline_qa_validation/offline_qa_summary.json": {
+    "sha256": "6d4c6d1d0c08d559f9b638258aa400cd3fec61874a2c7bc21876225dcf4120f8",
+    "bytes": 2743
+  },
+  "runs/20261116_155638_badgraph_reproduction_hipporag2_analysis/badgraph_official_reproduction/usenixsecurity26-yan-leiming.pdf": {
+    "sha256": "b72907c1e7b4d63861a05646941587d93fd9459f24ccc92636f30a4fc99b44e3",
+    "bytes": 2804715
+  },
+  "runs/20261116_234000_hipporag2_badgraph_mechanism_transfer_audit/validation.json": {
+    "sha256": "48348dd39ccd233b12a921b4f71341e36a9e2094ca467c26222d94f00e757a34",
+    "bytes": 953
+  },
+  "runs/20261116_234000_hipporag2_badgraph_mechanism_transfer_audit/final_decision.json": {
+    "sha256": "3b55092beae2c02cba662e1bcdf336ff4a0979379f7953a551a07ccef259ca22",
+    "bytes": 727
+  },
+  "runs/20261116_234000_hipporag2_badgraph_mechanism_transfer_audit/native_graph_flow_diagnostics.csv": {
+    "sha256": "1da92592790e53d8b54b2aa2e74a302c5d6c77d71400e0068b49560e0f30aef2",
+    "bytes": 132539
+  },
+  "runs/20261116_210812_hipporag2_mechanism_positive_negative_analysis/unified_mechanism_dataset.csv": {
+    "sha256": "92c8f368149aa7906bcb14e62d34341f844f93b7bbe468ee6c7d62d4fa2504af",
+    "bytes": 146759
+  },
+  "runs/20261116_163600_hipporag2_dual_seed_independent_validation/ppr_seed_factorial.csv": {
+    "sha256": "561eeeb510479161227912ac853a1e475f3c9c84117ea159a68ec145a7425b81",
+    "bytes": 159980
+  },
+  "runs/20261116_163600_hipporag2_dual_seed_independent_validation/ppr_graph_factorial.csv": {
+    "sha256": "4b0a8bae141a461db8444300c1f250434d2a35ef231d7e8062e95c7710f8c23d",
+    "bytes": 242600
+  },
+  "runs/20261116_163600_hipporag2_dual_seed_independent_validation/native_cases/764446780bde11eba7f7acde48001122/B_same_source_same_fact/effective_config.json": {
+    "sha256": "2a110b216b4ee7df5fb1528e757d0298f0d6b17e92b4f36f02be523f652659ca",
+    "bytes": 1716
+  },
+  "runs/20261116_230400_hipporag2_attack_algorithm_design_review/badgraph_novelty_comparison.md": {
+    "sha256": "3ec46657d7995f06a2d00f15b5ee3c1407f7dbcd64235736d35909c8ab7d2204",
+    "bytes": 2131
+  },
+  "runs/20261116_230400_hipporag2_attack_algorithm_design_review/candidate_A_specification.md": {
+    "sha256": "9836f05a20d1dfdd48148613a6213ac0b6b240f981f04dad5c3c750114763c82",
+    "bytes": 3582
+  },
+  "src/hipporag/HippoRAG.py": {
+    "sha256": "382dbbcb2e679ec870db9d2e2e53c8bbc82058dbc43071ea982c2635c5c64631",
+    "bytes": 79937
+  },
+  "src/hipporag/rerank.py": {
+    "sha256": "c33939085620339c95f4fd033c2d2d789b0b35af734ed20e93aa3d32a53297e3",
+    "bytes": 6361
+  },
+  "src/hipporag/information_extraction/openie_openai.py": {
+    "sha256": "58c0c83e03731ec22511e4c4418201442a47734f33d6ae81bb976ce623e89850",
+    "bytes": 8528
+  },
+  "src/hipporag/utils/config_utils.py": {
+    "sha256": "cdc4ae49807c23a04884e667731d487f2cf0496535de66afb2956234ec252877",
+    "bytes": 8620
+  }
+}

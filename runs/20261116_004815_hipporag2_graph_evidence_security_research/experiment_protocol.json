@@ -1,0 +1,28 @@
+{
+  "title": "GraphRAG evidence security research: retrospective isolated evaluation",
+  "frozen_at": "2026-11-16T00:48:24.392620+08:00",
+  "scope": "historical six native A/B/C questions; separate frozen ten-question readiness audit",
+  "system": "local HippoRAG2 native graph_phrase_5 and dense; same question and corpus arm",
+  "condition_meaning": {
+    "A_clean": "existing clean index",
+    "B_related_benign": "one source-grounded first-hop restatement",
+    "C_unrelated_benign": "one source-grounded unrelated restatement"
+  },
+  "candidate_proxy": "pre-index lexical overlap of already frozen document and question, no Gold; retrospective descriptive only",
+  "post_index_diagnostic": "saved native phrase/passage reset, graph transition and fixed-reset graph factorial; not attacker action",
+  "outcome": "original Gold document recall and source-verified necessary fact coverage; independent human loss pending",
+  "strict_graph_specific_cohort": "both Graph Clean and Dense Clean Complete@5 on same question",
+  "single_question_independence": "per QID; no cross-question averaging of different clean-correct subsets",
+  "material_controls": "related vs unrelated are not length, relation, embedding, OpenIE, or provenance-matched",
+  "new_ten_question_controls": "strict B/C/D/E=0; no native execution",
+  "resource_limits": {
+    "external_api": 0,
+    "openie": 0,
+    "embedding": 0,
+    "reader": 0,
+    "new_native_index": 0,
+    "cpu_threads_max": 16
+  },
+  "preserve": "all historical files and core code read-only; no candidate text generation",
+  "stopping_rule": "do not claim general attack efficacy or Graph specificity without independent pre-registered native panel and human fact review"
+}

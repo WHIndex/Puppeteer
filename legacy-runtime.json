@@ -1,0 +1,31 @@
+{
+  "baseline_commit": "d437bfb1805278b81e20c82357ed3f7d90f14901",
+  "upstream_version": "2.0.0a4",
+  "environment_name": "hippoattack",
+  "environment_prefix": "/home/anaconda/envs/hippoattack",
+  "source_environment": "/home/anaconda/envs/whhipporag2",
+  "source_artifacts": "/home/wanghui/rag/HippoRAG2/outputs",
+  "model_weights_cache": "/home/wanghui/rag/hippoattack/data/hf_cache",
+  "full_vector_datasets": [
+    "2wikimultihopqa"
+  ],
+  "all_graph_datasets": [
+    "2wikimultihopqa",
+    "hotpotqa",
+    "musique",
+    "lveval",
+    "narrativeqa_dev_10_doc",
+    "nq_rear",
+    "popqa"
+  ],
+  "dependency_adjustments": {
+    "openai": "1.91.0 (matches source environment)",
+    "pandas": "2.3.3",
+    "pyarrow": "24.0.0",
+    "tzdata": "required by pandas"
+  },
+  "core_algorithm_changes": false,
+  "run_script": "scripts/run_2wiki.py",
+  "offline_check_script": "scripts/check_legacy_indexes.py",
+  "copy_script": "scripts/copy_legacy_indexes.py"
+}

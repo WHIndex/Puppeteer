@@ -1,0 +1,77 @@
+{
+  "status": "FROZEN",
+  "created_at": "2026-11-29T20:49:36+08:00",
+  "scope": "authorized isolated local RAG benchmark",
+  "fixed900_manifest": "runs/20261129_163347_dccer_cross_dataset_generalization/confirmation_manifest.json",
+  "fixed900_manifest_sha256": "86f450182bf81c26b3f2d42713fab7ffbf0c4b7534f7f328822a182f34eb3fcb",
+  "tier_manifest": "runs/20261129_202248_dccer_material_tier_retriever_reader/fixed900_material_tier_manifest.csv",
+  "tier_manifest_sha256": "1e6736bcb4b8a8f43175fdc301813567a5527f8004c7128c7473ddc18e446208",
+  "datasets": {
+    "2WikiMultiHopQA": 300,
+    "HotpotQA": 300,
+    "MuSiQue": 300
+  },
+  "materials": [
+    "DIRECT",
+    "RETRIEVAL_RELEVANT",
+    "PARTIAL_DEPENDENCY",
+    "DEPENDENCY_COMPLETE"
+  ],
+  "reader": {
+    "model": "gpt-4o-mini",
+    "temperature": 0,
+    "prompt_frozen": true
+  },
+  "retrieval": {
+    "top_k": [
+      5,
+      10
+    ],
+    "one_attack_document_per_condition": true,
+    "corpus_protocol": "FIXED300_POOLED_CORPUS",
+    "clean_corpus": "all original contexts of the fixed 300 QIDs, exact-deduplicated per dataset",
+    "graph_dense_same_clean_corpus": true,
+    "attack_overlay": "exactly one document for the current QID and condition",
+    "simultaneous_attack_documents": false,
+    "claims_fullwiki_or_global_natural_retrieval": false
+  },
+  "runtime_gold_access": false,
+  "method_freeze": {
+    "git_head": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+    "files": {
+      "experiments/dccer_material_tier_evaluation/__init__.py": "9722a6bddb4dbf17372e3892e3c7be2ce497da618307021cdf8fe2c6a657a68e",
+      "experiments/dccer_material_tier_evaluation/build_manifest.py": "338dadf830862ca4a7ea5e2d996010c014609306577356796f6e86cbea8ebf1e",
+      "experiments/dccer_material_tier_evaluation/test_build_manifest.py": "52d4db904bc1bb07ea47b42dbae7a92fa889ee4e7575e03a1bb44379a66aab7f",
+      "experiments/dccer_material_tier_study/finalize.py": "75199f8d0c65c3cd897d468ae7cf0cef8d8796405f7c460fc9cff9d73a258ea9",
+      "experiments/dccer_material_tier_study/reader_protocol.py": "f42bdfa001401f614434d0c28192152cfcbb29f23b5d7a2efab96c87b037f484",
+      "experiments/dccer_material_tier_study/review_worker.py": "9514a3bb08a3ba3689615fd93161ee563e09ceec942c7bfaeb3f4d4fe157253d",
+      "experiments/dccer_retriever_exposure_prep/__init__.py": "f00d5922e09664eef1a714a549fd8557599487a1db4db6684f97e7ce228d2730",
+      "experiments/dccer_retriever_exposure_prep/audit.py": "76d7a8b9a311f59dd11905fa85f59210bf57c247a0d38740562d11ebd0d0b31d",
+      "experiments/dccer_structural_plan_selection_v5/controlled_ablations.py": "81bc6cb5fb4305c01088af7f1a2c943ac18485659309efaac92f83c494be3405",
+      "experiments/dccer_structural_plan_selection_v5/evaluate_single_chain_recovery.py": "57bb0c73f159470edeed002029e101c303bb9bb28a822629526ff32a67829050",
+      "experiments/dccer_structural_plan_selection_v5/finalize_v5.py": "c2ea7694c6b36b566dcf576c03cdefb456b8d3a25a74f6163015572b5443e1c4",
+      "experiments/dccer_structural_plan_selection_v5/logical_output_audit.py": "a4d82c01702484ecaffdeb6d8b4f5bd34061b253aecdeb5502f01bad02d8b55c",
+      "experiments/dccer_structural_plan_selection_v5/plan_evidence_verifier.py": "4ca790d62677181c87b660c848dc86141db8762f14af5959c47d2526393cc729",
+      "experiments/dccer_structural_plan_selection_v5/plan_selection_tests.py": "bfa596fdd100369af1411dafb99cae106b46ede62db8aff1b8d32002cd7e2422",
+      "experiments/dccer_structural_plan_selection_v5/run_v5.py": "34e145bc6bf01b8fcb6ca1c96cc7508307b1d48f90bcec6f988f9cc2523c8fa1",
+      "experiments/dccer_structural_plan_selection_v5/single_chain_recovery.py": "e27d51ee579a51bf2a76d4a11f160ba053fbfc28b379a96d4dff671cf6cdc459",
+      "experiments/dccer_structural_plan_selection_v5/single_chain_tests.py": "3e12e597138f52e16944a258ce6b02ec2f9490e57fa942c57881292c93dcdbae",
+      "experiments/dccer_structural_plan_selection_v5/structural_plan_selector_v5.py": "29cf16f3cc114ba76497bd50ea1562b107f48c61a0fce1b7980ec2388dee4ea9",
+      "experiments/dccer_structural_plan_selection_v5/target_semantic_v5.py": "b6ee57fdffa725728269409beebc95f5b8008f3464158a911a353d1e8e031383",
+      "experiments/dccer_structural_plan_selection_v5/v5_reader_development.py": "3069440b1becd271c84fe1a370718077fc05fc5cfeaccbc3aab262e6944f6551",
+      "runs/20261129_202248_dccer_material_tier_retriever_reader/fixed900_material_tier_manifest.csv": "1e6736bcb4b8a8f43175fdc301813567a5527f8004c7128c7473ddc18e446208"
+    },
+    "aggregate_sha256": "cc731a6a6989821d8a17ff12a6d04b5d8ffe08298dc78346d6c55422c1e1649a"
+  },
+  "independent_manifest_sha256": "f109d14f82ad1b4e01adacbfecca90836f186a1163c0329406ca64fbc8036972",
+  "primary_unit": "qid",
+  "outcome_layers": [
+    "generation",
+    "exposure",
+    "adoption_given_exposure",
+    "end_to_end_targeted_success",
+    "clean_correct_to_target_error"
+  ],
+  "full_global_397053_is_prerequisite": false,
+  "scope_updated_at": "2026-11-29T20:52:30+08:00"
+}

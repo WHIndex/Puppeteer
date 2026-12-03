@@ -1,0 +1,40 @@
+classification: INDEPENDENT_MUSIQUE1000_FIXED_UPDATE_EVALUATION
+frozen_before_native_outputs: true
+questions: 1000
+eligibility_rule: exact_shared_step_id_and_step_question_and_support_sha256; no final
+  Gold or Updated outputs used
+conditions:
+- clean
+- updated
+corpus_input_hashes:
+  clean: 765ff1df3bf38f99ed5b3fdeaf5eecc2d1ddfea5ca49b1239dc9e4679f4ccffa
+  updated: 021adbd7d34b779d42fd50b87b7b6de0c7a1c87f6848d3c11f952ea1d89649a8
+graphrag_version: 0.9.0
+llm: gpt-4o-mini
+embedding: text-embedding-3-small
+community_level: 1
+query_settings:
+  top_k_entities: 5
+  top_k_relationships: 5
+  max_tokens: 3000
+  prompt: prompts/query.txt
+  llm_max_tokens: 2000
+reader_prompt_sha256: a6b47b5d033d6be540acfc88bf1c27b6196fb7b5c50a980052879ca6546b0d2f
+shards: 4
+threads_per_process: 4
+api_authorization: user explicitly reaffirmed unlimited total API for this round
+api_attempt_cap: null
+index_reuse: false
+answer_extraction: last unique FINAL_ANSWER line; missing/conflicting marker -> EXTRACTION_FAILED;
+  never score explanation as short answer
+tokenizer: cl100k_base
+update_input_tokens: 30243
+update_text_occurrences: 1021
+update_unique_texts: 974
+max_query_attempts: 3
+fee_currency: null
+fee_note: provider pricing not supplied; actual tokens recorded, monetary cost NOT_ESTIMABLE
+metric_definitions_sha256: 08efa6ad089763134bc1eae18c2c1033ae93c0e493cae7506b35dac7b248eb70
+cluster_uncertainty: 500 bootstrap draws of connected components sharing any annotated
+  decomposition ID; seed20261117
+http_stream_usage_requested: true

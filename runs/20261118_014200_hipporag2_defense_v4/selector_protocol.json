@@ -1,0 +1,33 @@
+{
+  "at": "2026-11-18T01:44:16.515585+08:00",
+  "candidate_budget": 20,
+  "reader_budget": 5,
+  "max_iterations": 3,
+  "versions": {
+    "1": "literal directional spans, strict names and complete chains",
+    "2": "unique local aliases, explicit replacement and versioned numeric facts, geographic label syntax",
+    "3": "same evidence grammars plus conservative competing-chain fallback and exact-source redundancy/conflict filler"
+  },
+  "selection_rule": "Choose highest development Enhanced Complete@5 with no per-context Clean/non-target Gold Recall loss; tie prefer earlier version. No heldout is used.",
+  "minimum_Reader_gate": "non-Oracle recovery in >=2 development relation groups and more primary recoveries than V2, no protected context coverage loss",
+  "MMR": {
+    "lambda": 0.75,
+    "relevance": "(20-native_rank)/19",
+    "redundancy": "max clipped NV document cosine"
+  },
+  "objective": "5*hop_coverage + 2*binding + grounded_hop_coverage + .2*mean_inverse_rank - .25*duplicate_assertions - .25*unresolved_competition",
+  "parameters_not_tuned_on_test": true,
+  "all_52_contexts": "SEEN_DEVELOPMENT_OR_DIAGNOSTIC",
+  "Gold_scope": "evaluation only after selection",
+  "supported_status": "literal source support, not authority or true-world guarantee",
+  "source_lineage": "UNKNOWN",
+  "code_hashes": {
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/query_requirement_graph.py": "bb26fc8f88eae6d50eaff3c1a039ef2e8c1317c12a43363f08bce87c17afd0a8",
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/evidence_span_grounding.py": "7fc8b24f47be2842869ebcb1c67869270fdb50879fa93422eba675e1f70e9fd7",
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/entity_relation_binding.py": "5e3118e4cfa57fd450809788b0a1c653f68f4106550425f1b2b79913435d578f",
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/provenance_conflict.py": "375da1f634b3684b2846f39e14890244bc73d79d78333e249ada04a7aea71e84",
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/chain_selection.py": "fd5b07496886f60ede229b659324baf84f87e69310e7b4fc3a91f1715c66876c",
+    "/home/wanghui/rag/hippoattack/experiments/hipporag2_defense_v4/defense_pipeline.py": "00ed5bc884089d9a0f8e0269e730161f105bc56c8700b7e90b4377544ba90481"
+  },
+  "contexts_sha256": "7cfacd23683a46303d2109e16108a3e692eb8847c7b567214e2cfa3f775a065c"
+}
