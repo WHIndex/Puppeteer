@@ -1,3 +1,0 @@
-# 最终研究决定
-
-`HOLD_FOR_V5_INDEPENDENT_AI_REVIEW`。V5固定27题材料已导出且Reader协议已冻结，但V5逐题独立AI审核尚未导入，Reader保持NOT_RUN。旧V4审核文件同样缺失，因此不能安全列出汇总中声称的4道优先题。

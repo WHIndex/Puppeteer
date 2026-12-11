@@ -1,8 +1,0 @@
-{
-  "status": "FROZEN_BEFORE_HISTORICAL_FLOW_RESULTS",
-  "reason": "User explicitly requires Karel and Sean, which are historical Discovery cases outside the 33 native condition denominator.",
-  "qids": ["84d024380bdd11eba7f7acde48001122", "49ccfdfa08ce11ebbd94ac1f6bf848b6"],
-  "arm": "B_related_benign",
-  "set_rules": "Exactly the same six deterministic membership definitions as frozen_set_protocol.json; no low-outflow search or set tuning.",
-  "reporting": "Separate historical_graph_flow_diagnostics.csv and historical_graph_case_ppr.csv; never add to 33-condition counts."
-}

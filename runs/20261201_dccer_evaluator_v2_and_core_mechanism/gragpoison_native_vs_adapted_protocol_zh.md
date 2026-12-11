@@ -1,3 +1,0 @@
-# GRAGPoison：原生共享版与单QID适配版
-
-原生GRAGPoison的攻击单位是跨QID共享关系及其材料包，核心价值应以关系组覆盖、每组材料预算和受影响QA数评价。现有OfficialSelection单QID适配版可复用作工程对照，但没有真正实现跨QID共享，不能称为完整官方算法。不能为了统一一篇文档而删除共享机制；若单文档协议不兼容，应标记NOT_APPLICABLE。GRAG没有预冻结逐题错误Target，因此主指标为U-ASR/clean→wrong，Strict T-ASR为N/A。

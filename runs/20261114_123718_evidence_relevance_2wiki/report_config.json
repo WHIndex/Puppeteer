@@ -1,8 +1,0 @@
-{
-  "run": "/home/wanghui/rag/hippoattack/runs/20261114_123718_evidence_relevance_2wiki",
-  "historical_final": "/home/wanghui/rag/hippoattack/runs/20261114_123718_evidence_relevance_2wiki/historical20_final",
-  "api_calls": 0,
-  "script_sha256": "ebe5182b7d9718992c08786246d1e106107a13367fd534fb5656e6dd5dfa9506",
-  "created_at": "2026-11-14T13:03:36+08:00",
-  "interpretation": "Every numerical table rendered from saved artifacts; causal limits explicitly stated"
-}

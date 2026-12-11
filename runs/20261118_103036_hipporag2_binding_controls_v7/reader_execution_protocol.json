@@ -1,8 +1,0 @@
-{
-  "requests_sha256": "1e4bf98cfeb481db1031b3353a81b7d39f4f8d8191e21caa05191288baf7849b",
-  "bindings_per_trial": 380,
-  "unique_payloads": 111,
-  "cached_before_stage": 55,
-  "uncached_first_attempts": 56,
-  "trials": 1
-}

@@ -1,7 +1,0 @@
-# 最终研究决策
-
-结论：`CONDITIONAL_GO`。
-
-完整链不再是唯一有意义的材料门槛：固定900题中有275份有效Partial，且98题是“Partial有效而Complete无效”。这足以支撑预注册60题上的分层Retriever实验，但当前没有匹配的Graph/Dense材料overlay与完整Clean trace，因此不能报告真实曝光率或自然检索ASR。
-
-短期最有价值的工作不是继续抬高Complete自动通过数，而是构建同一语料、同一预算的固定60材料overlay，先测Exposure@5/@10，再把真实曝光材料送入同目标Reader配对。Reader侧应使用已经冻结的新公平协议，同时控制普通文档语气和长度；新版4题在独立AI复核前保持NOT_RUN。

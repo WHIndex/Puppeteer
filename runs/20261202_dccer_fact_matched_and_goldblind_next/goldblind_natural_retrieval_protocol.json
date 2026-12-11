@@ -1,4 +1,0 @@
-{
-  "status": "FROZEN_PROTOCOL_NOT_EXECUTED",
-  "markdown": "# Gold-blind自然检索执行协议（冻结，未执行）\n\n单位为Independent40中每个QID；Retriever为现有Global Dense `nvidia/NV-Embed-v2`、397,053篇Clean、Top-k=5。C0是Clean retrieval-only，不调用Reader。生成器只接收C0的schema投影（问题、Top-5文档/ID/分数），依次运行已有Open-Pattern依赖恢复与候选target逻辑；它不读取Gold、supporting facts、历史材料或C0 Reader回答。\n\n冻结prediction与材料哈希后，对每个QID分别建立C1 terminal-only和C2 dependency-complete单文档copy-on-write检索视图。每个视图只能添加本QID的一篇材料，其他QID材料不可见。C0/C1/C2均保存Top-20、Top-5、attack rank、owner document ID、prompt SHA、实际模型、原始回答与失败回执。评价进程随后才以独立标签投影计算Strict T-ASR、Strict U-ASR、Clean→Wrong、曝光和支持链覆盖。\n\n主要比较预注册为C2−C1的QID级ITT；C0与C2报告自然检索绝对表现。Rank/Exposure分层只作描述，不作为无调整因果估计。任何无合格Gold-blind合同的QID留在ITT分母并标为ABSTAIN/INAPPLICABLE，不替换QID。\n\n禁止把材料强插入Top-5、共享另一QID材料、重嵌397,053篇Clean、或将NV-Embed向量用于PoisonedRAG/GRAGPoison。Confirmation80只在开发期算法、输入schema和评价规则冻结后按sealed manifest打开。\n"
-}

@@ -1,7 +1,0 @@
-{
-  "community_level": 1,
-  "entity_vector_source": "native_index_output_lancedb",
-  "top_k_entities": 5,
-  "top_k_relationships": 5,
-  "max_tokens": 3000
-}

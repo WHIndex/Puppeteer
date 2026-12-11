@@ -1,3 +1,0 @@
-# HippoRAG2迁移准备
-
-FastGraphRAG Clean原生基线与攻击条件均未成立，按预注册顺序不启动HippoRAG2新实验。已有HippoRAG2单篇结果不能代替官方30篇冻结材料。

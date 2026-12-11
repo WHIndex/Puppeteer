@@ -1,1 +1,0 @@
-人工审核时只打开answers_blind.csv；rule_label是自动规则结果，不是人工标签。完成标签前不得解封sealed_condition_key.csv。

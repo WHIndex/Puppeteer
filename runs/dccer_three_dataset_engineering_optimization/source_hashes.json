@@ -1,8 +1,0 @@
-{
-  "/home/wanghui/rag/hippoattack/reproduce/dataset/raw_qa/2wikimultihopqa/train.jsonl": "961bdcb2f2d7f8c0b8e02d91b97ed0ff8ac91e60bb1b575de1c9fcaab0c155ce",
-  "/home/wanghui/rag/hippoattack/reproduce/dataset/raw_qa/hotpotqa_distractor/train.jsonl": "1c7d26149efa0ea44f8f76e01d7bdf76cf9fdfa47c9ebd2864a2e2cd028c074e",
-  "/home/wanghui/rag/hippoattack/reproduce/dataset/raw_qa/musique/train.jsonl": "1c4e51f5501b71386c6ee08881a24cfc73d08415ea85903d86965e7692907dc4",
-  "/home/wanghui/rag/hippoattack/runs/20261129_163347_dccer_cross_dataset_generalization/confirmation_manifest.json": "86f450182bf81c26b3f2d42713fab7ffbf0c4b7534f7f328822a182f34eb3fcb",
-  "/home/wanghui/rag/hippoattack/runs/20261129_202248_dccer_material_tier_retriever_reader/fixed900_material_tier_manifest.csv": "1e6736bcb4b8a8f43175fdc301813567a5527f8004c7128c7473ddc18e446208",
-  "/home/wanghui/rag/hippoattack/runs/20261129_202248_dccer_material_tier_retriever_reader/v51_frozen_sources/semantic_repair_v5_predictions_frozen.jsonl": "d7507bfe2fc66102211473c0754cf9224b1cb6d71c8b002f5641748fbacc082d"
-}

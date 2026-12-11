@@ -1,9 +1,0 @@
-{
-  "mode": "frozen20",
-  "api_calls_allowed": 0,
-  "device": "cpu",
-  "cpu_threads": 16,
-  "script_sha256": "a641eb6d35972916b68f14cf664d3bdbbb26f010412e50fbae8b8774e1dcb574",
-  "index_method": "unmodified HippoRAG.index with exact required OpenIE and embedding rows",
-  "query_model": "local NV-Embed-v2, actual newly encoded queries, no historical resets"
-}

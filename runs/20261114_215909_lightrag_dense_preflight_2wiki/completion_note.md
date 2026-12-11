@@ -1,9 +1,0 @@
-# 最终核验补充
-
-主实验全部完成；原始来源哈希、24题、7份语料及LightRAG核心均未改变。详细结果见report_zh.md。
-
-embedding_cache_audit_preflight.json保留编码前状态，embedding_cache_audit.json补充实际复用20/新任务12247/验证4次的执行账本。
-编码前已因表示与配置资格不符拒绝旧HippoVDB，编码后进一步只读扫描两份6119行Parquet内容列：与当前两种表示的精确Chunk文本匹配均为0，记录于legacy_vector_store_exact_audit.json。这项全列核验是事后检查，未伪称编码前已扫描。
-
-NV四个权重分片重新计算SHA256全部吻合本地HF内容寻址名；实际模型配置/代码版本和旧输入兼容性检查均保留。
-所有模型任务已结束，没有后台续跑。300篇Title基础抽取+gleaning需要600次、预计157万–202万token，另加关键词和未知摘要；仍无本轮后续API预算授权。

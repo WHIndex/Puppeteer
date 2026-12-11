@@ -1,3 +1,0 @@
-# 失败分析
-
-169道中恢复0；其余按`relation_failure_169_diagnostic.csv`区分RETRIEVAL_MISS与RELATION_GROUNDING_FAILURE。复杂约束未被静默降级。

@@ -1,7 +1,0 @@
-{
-  "input_dir": "/home/wanghui/rag/hippoattack/runs/20261114_110727_isolated_identity_research/matched_newton/correct_identity_1",
-  "execute_cache_only": false,
-  "gpu": null,
-  "script_sha256": "91cf993e008e02ebf4285cd8967202c0f10f1b631a07e076cec351d38f37539c",
-  "api_calls_allowed": false
-}

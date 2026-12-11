@@ -1,3 +1,0 @@
-# Recorded command; API credentials are inherited, never written here.
-cd /home/wanghui/rag/hippoattack
-nohup /home/anaconda/envs/hippoattack/bin/python -u /home/wanghui/rag/hippoattack/scripts/run_2wiki.py --model gpt-4o-mini --limit 0 --embedding-batch-size 1 --result-dir /home/wanghui/rag/hippoattack/runs/20261113_203926_hippoattack_gpt4omini_2wikimultihopqa_full1000_qa --run-timestamp 20261113_203926 > /home/wanghui/rag/hippoattack/runs/20261113_203926_hippoattack_gpt4omini_2wikimultihopqa_full1000_qa/logs/20261113_203926_hippoattack_gpt4omini_2wikimultihopqa_full1000_qa.nohup.log 2>&1 < /dev/null &

@@ -1,1 +1,0 @@
-The model route exposes text-embedding-3-small (verified). This smoke had no live cross-QID Stage-1 relation, so source-faithful protocol prohibits Stage 2/3 material generation; no QID-specific fallback was used.

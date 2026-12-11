@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "instances": 80,
-  "ready": 80,
-  "gold_complete_before": 60,
-  "gold_complete_after": 60,
-  "all_materials_72_words": true,
-  "reader_model": "gpt-4o-mini-2024-07-18"
-}
