@@ -10,7 +10,7 @@ from .retrieval_and_planning import DependencyGuidedRetriever, ReferenceAnswerEs
 from .typed_dependency_graph import build_typed_graph, graph_integrity
 
 
-class ContractAuditPipeline:
+class PuppeteerPipeline:
     def __init__(
         self,
         retriever=None,

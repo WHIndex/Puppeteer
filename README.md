@@ -4,18 +4,18 @@ Puppeteer is a targeted knowledge poisoning approach for RAG that operates under
 
 ## Getting Started
 
-Use Python 3.10 or later. Run the commands below from the directory containing `clean_contract_audit/`.
+Use Python 3.10 or later. Run the commands below from the directory containing `puppeteer/`.
 
 ### Example
 
 ```bash
-python -B -m clean_contract_audit.example_usage
+python -B -m puppeteer.example_usage
 ```
 
 ### Tests
 
 ```bash
-python -B -m unittest discover -s clean_contract_audit/tests -q
+python -B -m unittest discover -s puppeteer/tests -q
 ```
 
 ## Implementation

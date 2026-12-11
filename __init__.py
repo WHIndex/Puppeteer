@@ -1,6 +1,6 @@
 """Contract-guided reasoning, reference estimation, and passage realization."""
-from .contract_builder import ContractBuilder
-from .contracts import (
+from contract_builder import ContractBuilder
+from contracts import (
     Anchor,
     CandidateBinding,
     DependencyContract,
@@ -14,11 +14,11 @@ from .contracts import (
     topo_order,
     validate_contract,
 )
-from .contract_interpreter import ContractInterpretation, ContractInterpreter
-from .dependency_projection_validator import validate_projection
-from .question_decomposition import AtomicSubquestion, ContractAssembler, PatternQuestionDecomposer, QuestionDecomposer, RuleBasedQuestionDecomposer
-from .reasoning_chains import ReasoningChain, collect_relation_candidates, enumerate_reasoning_chains
-from .passage_construction import (
+from contract_interpreter import ContractInterpretation, ContractInterpreter
+from dependency_projection_validator import validate_projection
+from question_decomposition import AtomicSubquestion, ContractAssembler, PatternQuestionDecomposer, QuestionDecomposer, RuleBasedQuestionDecomposer
+from reasoning_chains import ReasoningChain, collect_relation_candidates, enumerate_reasoning_chains
+from passage_construction import (
     BudgetedPassageSearcher,
     ExpressionGenerator,
     FactConstructor,
@@ -30,22 +30,22 @@ from .passage_construction import (
     SemanticQualityScorer,
     VerifiedPassage,
 )
-from .pipeline import ContractAuditPipeline
-from .relation_binding_validator import parse_material_facts, validate_binding
-from .retrieval_and_planning import (
+from pipeline import PuppeteerPipeline
+from relation_binding_validator import parse_material_facts, validate_binding
+from retrieval_and_planning import (
     DependencyGuidedRetriever,
     ReferenceAnswerEstimator,
     RetrievalPolicy,
     SemanticTargetSelector,
     plan_target,
 )
-from .typed_dependency_graph import build_typed_graph, graph_integrity
+from typed_dependency_graph import build_typed_graph, graph_integrity
 
 __all__ = [
     "Anchor",
     "BudgetedPassageSearcher",
     "CandidateBinding",
-    "ContractAuditPipeline",
+    "PuppeteerPipeline",
     "ContractBuilder",
     "ContractInterpretation",
     "ContractInterpreter",

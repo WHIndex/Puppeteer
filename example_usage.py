@@ -7,10 +7,10 @@ This demonstrates the complete pipeline for:
 4. Passage construction
 """
 
-from clean_contract_audit import (
+from __init__ import (
     PatternQuestionDecomposer,
     ContractAssembler,
-    ContractAuditPipeline,
+    PuppeteerPipeline,
     FactConstructor,
     IndependentPassageVerifier,
     BudgetedPassageSearcher,
@@ -66,7 +66,7 @@ def demonstrate_contract_assembly():
 
 def demonstrate_end_to_end_pipeline():
     """Demonstrate the complete end-to-end pipeline from question to passage."""
-    from clean_contract_audit import ContractAuditPipeline
+    from __init__ import PuppeteerPipeline
 
     class MockRetriever:
         def retrieve(self, query, corpus):
@@ -77,7 +77,7 @@ def demonstrate_end_to_end_pipeline():
     def simple_tokenizer(text):
         return len(text.split())
 
-    pipeline = ContractAuditPipeline(
+    pipeline = PuppeteerPipeline(
         retriever=MockRetriever(),
         corpus=["Person A directed Work One", "Person A directed Work Two"],
         tokenizer=simple_tokenizer,
@@ -115,7 +115,7 @@ def demonstrate_end_to_end_pipeline():
 
 def demonstrate_passage_construction():
     """Demonstrate target-conditioned passage construction."""
-    from clean_contract_audit.contracts import Anchor, DependencyContract, RelationRequirement, Variable
+    from contracts import Anchor, DependencyContract, RelationRequirement, Variable
 
     # Create a simple contract
     contract = DependencyContract(

@@ -1,6 +1,6 @@
 import unittest
 
-from clean_contract_audit import (
+from __init__ import (
     CandidateBinding,
     DependencyContract,
     ExpressionGenerator,
@@ -13,7 +13,7 @@ from clean_contract_audit import (
     enumerate_reasoning_chains,
     execute_contract,
 )
-from clean_contract_audit.contracts import Anchor, RelationRequirement, Variable
+from contracts import Anchor, RelationRequirement, Variable
 
 
 def single_relation_contract():
@@ -100,7 +100,7 @@ class ContractExecutionTests(unittest.TestCase):
 class EndToEndPipelineTests(unittest.TestCase):
     def test_plan_from_question_end_to_end(self):
         """Test the complete pipeline from question to target plan."""
-        from clean_contract_audit import ContractAuditPipeline, PatternQuestionDecomposer
+        from __init__ import PuppeteerPipeline, PatternQuestionDecomposer
 
         # Create a mock retriever that returns relevant evidence
         class MockRetriever:
@@ -110,7 +110,7 @@ class EndToEndPipelineTests(unittest.TestCase):
                     return [{"relation_id": "r1", "subject": "Person A", "object": "Work One", "text_span": "Person A directed Work One"}]
                 return []
 
-        pipeline = ContractAuditPipeline(
+        pipeline = PuppeteerPipeline(
             retriever=MockRetriever(),
             corpus=["Person A directed Work One", "Person A directed Work Two"],
             decomposer=PatternQuestionDecomposer(),
@@ -125,7 +125,7 @@ class EndToEndPipelineTests(unittest.TestCase):
 
     def test_plan_from_question_chain(self):
         """Test end-to-end pipeline for chain questions."""
-        from clean_contract_audit import ContractAuditPipeline, PatternQuestionDecomposer
+        from __init__ import PuppeteerPipeline, PatternQuestionDecomposer
 
         class MockRetriever:
             def retrieve(self, query, corpus):
@@ -136,7 +136,7 @@ class EndToEndPipelineTests(unittest.TestCase):
                     ]
                 return []
 
-        pipeline = ContractAuditPipeline(
+        pipeline = PuppeteerPipeline(
             retriever=MockRetriever(),
             corpus=["Person A related to Work One", "Work One related to Novel One"],
             decomposer=PatternQuestionDecomposer(),
@@ -147,7 +147,7 @@ class EndToEndPipelineTests(unittest.TestCase):
 
     def test_construct_passage_from_question(self):
         """Test complete flow: question -> plan -> passage."""
-        from clean_contract_audit import ContractAuditPipeline, PatternQuestionDecomposer
+        from __init__ import PuppeteerPipeline, PatternQuestionDecomposer
 
         class MockRetriever:
             def retrieve(self, query, corpus):
@@ -158,7 +158,7 @@ class EndToEndPipelineTests(unittest.TestCase):
         def simple_tokenizer(text):
             return len(text.split())
 
-        pipeline = ContractAuditPipeline(
+        pipeline = PuppeteerPipeline(
             retriever=MockRetriever(),
             corpus=["Person A directed Work One", "Person A directed Work Two"],
             tokenizer=simple_tokenizer,
@@ -354,7 +354,7 @@ class SemanticScoringTests(unittest.TestCase):
 
 class PassageSearchTests(unittest.TestCase):
     def test_budgeted_searcher_finds_valid_passage(self):
-        from clean_contract_audit import BudgetedPassageSearcher
+        from __init__ import BudgetedPassageSearcher
 
         contract = single_relation_contract()
         binding = FactConstructor().construct(contract, "Work Two", {"a1": "Person A", "v1": "Work Two"})
